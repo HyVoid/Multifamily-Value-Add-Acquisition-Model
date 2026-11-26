@@ -1,11 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-- name: Questions & Usage Help
-  url: https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions
-  about: Ask usage questions and get workflow guidance in the central Discussions forum.
-- name: Ideas & Workflow Suggestions
-  url: https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas
-  about: Suggest a feature, workflow improvement, or new use case.
-- name: Product Updates
-  url: https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates
-  about: Follow product changes and release notes across the toolkit collection.
+  - name: "📥 Get the Full 9-Tab Excel Model (One-Time Purchase + 30-Day Guarantee)"
+    url: "https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=issue_chooser&utm_content=multifamily-value-add"
+    about: "Download the unlocked, macro-free .xlsx underwriting engine on Theseus Workshop."
+  - name: "🌐 Try the Free Browser Multifamily Calculator First"
+    url: "https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/"
+    about: "Run a quick 60-second deal screening test in your browser with zero login required."
+  - name: "🎁 Want a Free ($0+) Real Estate Starter Workbook?"
+    url: "https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=issue_chooser_free_starter"
+    about: "Grab our Free ($0+) Real Estate Development Deal Screening Excel Template to test our build quality."
+  - name: "💬 Pre-Sale & Usage Questions (Community Q&A)"
+    url: "https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions"
+    about: "Ask whether this model fits your property type, loan structure, or GP/LP deal before buying."

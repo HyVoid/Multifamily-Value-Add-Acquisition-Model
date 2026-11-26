@@ -1,104 +1,50 @@
-name: Bug report
-description: Report a reproducible problem in Multifamily Value-Add Acquisition & Underwriting Model. This form is for technical
-  defects; use the central Discussions links for general questions and ideas.
-title: '[Bug] Multifamily Value-Add Acquisition & Underwriting Model'
+name: "🐞 Report a Calculation or Web App Bug"
+description: "Report a reproducible formula error, validation issue, or browser calculator bug."
+title: "[Bug] "
+labels: ["bug"]
 body:
-- type: markdown
-  attributes:
-    value: Please report one issue per submission. Do not attach or paste production files. A small synthetic example is usually
-      enough to reproduce a calculation or workflow problem.
-- type: dropdown
-  id: problem_area
-  attributes:
-    label: Workflow area
-    description: Choose the part of the workbook or workflow where the issue occurs.
-    options:
-    - Rent roll, occupancy, vacancy, or loss-to-lease
-    - T12 income / operating expense assumptions
-    - NOI, cap rate, or yield-on-cost
-    - Debt sizing (LTV, DSCR, debt yield)
-    - Value-add renovation / CapEx timing
-    - Monthly cash flow and equity funding
-    - Refinance, exit cap rate, or valuation sensitivity
-    - IRR, cash-on-cash, or equity multiple
-    - Excel / browser compatibility
-    - Other
-  validations:
-    required: true
-- type: dropdown
-  id: environment
-  attributes:
-    label: Where did the issue occur?
-    description: Choose the closest environment.
-    options:
-    - Browser-based tool / web demo
-    - Microsoft Excel for Microsoft 365
-    - Microsoft Excel 2021
-    - Google Sheets preview
-    - Other / not sure
-  validations:
-    required: true
-- type: input
-  id: version
-  attributes:
-    label: Version / page / workbook context
-    description: Provide the workbook version, release / commit, browser, Excel build, or exact catalog page / tool link where
-      relevant.
-    placeholder: e.g. workbook v1.2; Excel 365 Version ...
-  validations:
-    required: false
-- type: input
-  id: summary
-  attributes:
-    label: Issue summary
-    description: A concise title describing what is wrong.
-    placeholder: e.g. A valid input is not included in the summary
-  validations:
-    required: true
-- type: textarea
-  id: expected_actual
-  attributes:
-    label: Expected result and actual result
-    description: Explain what you expected to happen and what happened instead. Include the affected output / field / cell
-      if known.
-    placeholder: 'Expected: ...
-
-      Actual: ...'
-  validations:
-    required: true
-- type: textarea
-  id: steps
-  attributes:
-    label: Steps to reproduce
-    description: List the smallest sequence of actions that reproduces the issue. Include relevant settings or assumptions.
-    placeholder: '1. Open ...
-
-      2. Enter synthetic values ...
-
-      3. Review ...'
-  validations:
-    required: true
-- type: textarea
-  id: safe_example
-  attributes:
-    label: Synthetic example (no real business data)
-    description: A fictional apartment deal with made-up unit counts, rents, expenses, loan terms, and renovation assumptions.
-      Do not include an actual offering memorandum or identifiable property data. Do not include personal, confidential, or
-      production data. Do not attach the original workbook or exports.
-    placeholder: 'Input values: ...
-
-      Expected output: ...
-
-      Actual output: ...'
-  validations:
-    required: true
-- type: checkboxes
-  id: privacy_check
-  attributes:
-    label: Privacy confirmation
-    options:
-    - label: I have removed personal, confidential, and production data and have used only synthetic or adequately de-identified
-        information.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Where did the issue occur?"
+      options:
+        - "Full 9-Tab Excel Workbook (.xlsx) — Microsoft 365 / Excel 2021+"
+        - "Full 9-Tab Excel Workbook (.xlsx) — Older Excel Version"
+        - "Free Browser Calculator (GitHub Pages)"
+        - "Google Sheets Preview"
+    validations:
       required: true
-  validations:
-    required: true
+
+  - type: input
+    id: affected_sheet
+    attributes:
+      label: "Affected worksheet or section"
+      placeholder: "e.g., Sheet 5 Debt Sizing Engine / Sheet 6 Monthly Cash Flow"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Expected vs. actual result"
+      description: "Explain what you expected to see versus what the model displayed."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce (synthetic numbers only)"
+      placeholder: |
+        1. Set Purchase Price = $10,000,000
+        2. Set Min DSCR = 1.25x...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "Privacy & Data Safety Confirmation (Required)"
+      options:
+        - label: "I have removed all real rent rolls, tenant info, addresses, lender emails, and confidential deal assumptions."
+          required: true

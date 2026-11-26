@@ -1,0 +1,44 @@
+name: "💡 Request a Multifamily Feature or Custom Underwriting Scenario"
+description: "Need an extra loan structure (e.g., Bridge-to-Agency refi, Waterfall split) or a custom Excel decision toolkit?"
+title: "[Request] "
+labels: ["enhancement", "product-idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us what real estate underwriting problem or scenario you want to model faster. Your feedback directly guides upcoming updates and new toolkits at **Theseus Workshop**.
+
+  - type: dropdown
+    id: request_scope
+    attributes:
+      label: "What type of scenario do you need?"
+      options:
+        - "Add a feature to the Multifamily Value-Add Model (e.g., Refinance, GP/LP Waterfall, Mezzanine Debt)"
+        - "Adapt for a different asset class (e.g., Mobile Home Park, Self-Storage, Mixed-Use, Short-Term Rental)"
+        - "Build a new plug-and-play Excel toolkit for another business decision"
+    validations:
+      required: true
+
+  - type: input
+    id: deal_size
+    attributes:
+      label: "Typical property size / your role"
+      placeholder: "e.g., 12–40 unit apartment investor, first-time syndicator, CRE broker..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: decision_pain
+    attributes:
+      label: "What specific decision or calculation is slowing you down right now?"
+      placeholder: "e.g., Modeling a 24-month bridge loan refinance into agency debt with a 70/30 LP/GP split..."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "Privacy Check (Required)"
+      options:
+        - label: "I confirm this post contains NO real property addresses, rent rolls, tenant names, OMs, or confidential financial data."
+          required: true
