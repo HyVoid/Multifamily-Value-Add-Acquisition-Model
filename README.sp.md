@@ -1,341 +1,372 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Plantilla Excel de Underwriting Multifamily y Calculadora Gratuita de Adquisición de Apartamentos (Pro Forma Value-Add)
+# Multifamily Underwriting Excel Template & Free Apartment Acquisition Calculator (Value-Add Real Estate Pro Forma)
 
-<img width="1060" height="790" alt="Multifamily Value-Add Acquisition Model Excel Dashboard Preview" src="https://github.com/user-attachments/assets/4e7e3ff9-ad58-497b-b373-1e02dc6b40d2" />
+<img width="1060" height="790" alt="image" src="https://github.com/user-attachments/assets/4e7e3ff9-ad58-497b-b373-1e02dc6b40d2" />
 
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
-![Platform](https://img.shields.io/badge/Platform-Free%20Web%20App%20%2B%209--Tab%20Excel-green.svg)
-![Skill Level](https://img.shields.io/badge/Skill%20Level-Beginner%20to%20Syndicator-orange.svg)
-![Automation](https://img.shields.io/badge/Formulas-100%25%20Automated%20%7C%20No%20Macros-brightgreen.svg)
+![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
+![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Tool%20%2B%20Excel%20Workbook-green.svg)
+![Built For](https://img.shields.io/badge/Built%20For-Beginners%2C%20Contractors%20%26%20Operators-orange.svg)
+![Automation](https://img.shields.io/badge/Setup-Zero%20Formulas%20%7C%20No%20Macros%20%7C%20Actively%20Maintained-brightgreen.svg)
 
-> **Deje de confiar en folletos inflados de brókers—y deje de pagar $200/mes por software inmobiliario comercial sobrecargado.**
+**Analice cualquier operación de apartamentos con creación de valor en minutos, sin necesidad de un título en finanzas, hojas de cálculo caseras frágiles ni suscripciones de software inmobiliario de $200/month.**
+
+Esta plantilla de Excel lista para usar para el análisis de suscripción de inmuebles multifamiliares y esta calculadora en línea gratuita de adquisición de apartamentos ofrecen a inversores primerizos, compradores que pasan del sector residencial al comercial y contratistas pequeños y medianos un pro forma inmobiliario comercial (CRE) de nivel institucional mediante un sencillo flujo de copiar y pegar. Calcule automáticamente el **resultado operativo neto (NOI), las tasas de capitalización (Cap Rates), el flujo de caja de la renovación, los límites de préstamo según DSCR/rentabilidad de la deuda (Debt Yield), la rentabilidad Cash-on-Cash, la TIR apalancada (Levered IRR) y el múltiplo de capital (Equity Multiple, MoIC)**, sin escribir fórmulas ni emplear macros VBA.
+
+> 🌐 **Paso 1: Cribado de una operación en 60 segundos (en el navegador)**  
+> Pruebe al instante el folleto de un corredor o cifras aproximadas de una operación, sin iniciar sesión ni instalar nada:  
+> 👉 [**Lance la calculadora interactiva gratuita de cribado de operaciones multifamiliares**](https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/)
 >
-> El **Multifamily Value-Add Acquisition Model** es una **plantilla Excel de underwriting de apartamentos lista para usar (9 pestañas conectadas)** acompañada de una **calculadora gratuita de screening de operaciones en el navegador**. Pegue las cifras del Offering Memorandum (OM) del bróker, los estados financieros T12 y su presupuesto de renovación para calcular automáticamente el **Ingreso Neto Operativo (NOI)**, los **límites de préstamo LTV/DSCR/Debt Yield**, el **IRR Apalancado**, el **Retorno Cash-on-Cash** y el **Múltiplo de Equity (MoIC)**—con **cero escritura de fórmulas y cero macros**.
-
-### Pruébelo Gratis en Su Navegador — O Hágase para Siempre con el Motor Excel Completo de 9 Pestañas
-
-Pruebe una operación real en 60 segundos con la calculadora gratuita del navegador, inspeccione la estructura del libro de trabajo en Google Sheets, o desbloquee el motor completo de underwriting en `.xlsx` sin conexión con una **compra única** (sin suscripciones recurrentes, respaldado por una **garantía de devolución de 30 días sin preguntas**):
-
-- 🌐 **[Lance la Calculadora Gratuita de Screening de Operaciones Multifamily en el Navegador](https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/)**
-  Sin registro. Sin instalación. Ejecute una verificación de coherencia de 60 segundos sobre cualquier Offering Memorandum de bróker directamente en su navegador.
-- 📥 **[Obtenga el Pro Forma Excel Automatizado Completo de 9 Pestañas (.XLSX) — Compra Única](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add)**
-  Sea dueño del libro de trabajo completo sin conexión para análisis ilimitado de operaciones, modelado de rent roll unidad por unidad, proyecciones de flujo de caja de 60 meses, dimensionamiento de deuda listo para el prestamista y tableros para inversores. *Garantía de devolución de 30 días.*
-- 👀 **[Inspeccione la Estructura de las 9 Pestañas en Google Sheets](https://docs.google.com/spreadsheets/d/1lFjqX9GyKnwEHStzKeR1rcSUyhuLuChk/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-  Previsualice cada hoja de cálculo, cada bloque de entradas y cada tablero de resultados antes de comprar. *(Nota: la vista previa de Google Sheets puede mostrar ocasionalmente advertencias de compatibilidad `#NAME?` que no ocurren al abrir el archivo en Microsoft Excel.)*
-
-> 💡 *¿Evalúa subdivisiones de terreno sin construir o casas adosadas pequeñas de 2–4 unidades en lugar de apartamentos de 5+ unidades? Comience primero con nuestra **[Herramienta Gratuita ($0+) de Screening de Operaciones de Desarrollo Inmobiliario](https://github.com/HyVoid/real-estate-development-feasibility-excel)**.*
+> 📥 **Paso 2: Motor completo de Excel automatizado (.XLSX)**  
+> ¿Listo para modelar rent rolls unidad por unidad, desembolsos de renovación, límites del prestamista y guardar operaciones ilimitadas sin conexión?  
+> 👉 [**Obtenga el modelo completo de Excel para suscripción de multifamiliares sin bloquear (compra única, garantía de devolución de dinero de 30 días)**](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add)
+>
+> 👀 **¿Quiere revisar primero la estructura?**  
+> 👉 [**Vea la estructura de la hoja de cálculo en Google Sheets**](https://docs.google.com/spreadsheets/d/1lFjqX9GyKnwEHStzKeR1rcSUyhuLuChk/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true) *(Nota: en Google Sheets pueden aparecer avisos `#NAME?` propios de la vista previa debido a diferencias en la sintaxis de fórmulas de Excel; el archivo `.xlsx` descargado funciona correctamente en Microsoft Excel.)*
 
 ---
 
-## Calculadora Web Gratuita vs. Pro Forma Excel Completo de 9 Pestañas
+## 🧠 Por qué los principiantes inteligentes y los contratistas pierden dinero con operaciones «de aspecto estupendo» (lógica del sector)
 
-Use la calculadora web gratuita para filtrar rápidamente los malos folletos de brókers. Pásese al motor Excel sin conexión cuando esté listo para ejecutar números serios, guardar su pipeline de operaciones y llegar a las reuniones con prestamistas o inversores con confianza:
+Si viene de rehabilitar viviendas unifamiliares para revender, de la contratación general o de comprar su primer edificio de apartamentos de 5 o más unidades, el sector comercial multifamiliar se rige por unas reglas completamente distintas.
 
-| Capacidad | Calculadora Gratuita en el Navegador | Pro Forma Excel Completo de 9 Pestañas (.XLSX) |
-| :--- | :--- | :--- |
-| **Verificación Rápida de la Operación en 60 Segundos** | Incluida (Instantánea) | Incluida (Flujo de Copiar y Pegar) |
-| **Rent Roll por Unidad y Rotación de Arrendamientos** | Resumen Simplificado | **Rent Roll Completo Unidad por Unidad + Calendario de Loss-to-Lease** |
-| **CapEx de Renovación y Tiempo de Inactividad Mensuales** | Estimación de Alto Nivel | **Motor de Ritmo de Renovación y Desembolsos Mes a Mes** |
-| **Dimensionamiento de Deuda del Prestamista con 4 Restricciones** | Verificación Básica de Deuda | **Limita Automáticamente el Préstamo Según LTV, LTC, DSCR Mín. y Debt Yield** |
-| **Motor de Flujo de Caja Plurianual** | Métricas de Resumen | **Pro Forma Completa de Operaciones y Financiamiento de 60 Meses** |
-| **Matriz de Sensibilidad del Cap Rate de Salida** | Verificación Básica de Salida | **Valoración con NOI Prospectivo de 12M + Tabla de Estrés de Cap Rate** |
-| **Guardar Pipeline de Operaciones y Compartir Informes** | Solo Sesión | **Archivos `.xlsx` Ilimitados Sin Conexión + Tablero Ejecutivo** |
-| **Precio y Garantía** | 100% Gratis | **Pago Único (Sin SaaS) + Garantía de Devolución de 30 Días** |
-
----
-
-## 6 Errores Costosos en Multifamily de los Que Esta Plantilla Lo Protege
-
-La mayoría de los inversores en apartamentos primerizos y en fase de crecimiento pierden dinero no por un mal inmueble, sino porque confían en folletos optimistas de brókers o pasan por alto reglas ocultas de calendario y de prestamistas:
-
-| Error de Alto Riesgo en la Operación | Cómo lo Protege Este Modelo Excel Automatizado |
-| :--- | :--- |
-| **Pagar de más por edificios de apartamentos** | **Comparador de Precio de Compra vs. Valor Estabilizado**: Evalúa su precio de entrada frente al NOI estabilizado prospectivo, el Cap Rate de entrada y el Yield-on-Cost para que conozca su margen real antes de presentar una oferta. |
-| **Creer en los aumentos de renta «del Día 1» del bróker** | **Analizador de Rent Roll y Rotación de Arrendamientos**: Escala los aumentos de renta estrictamente a medida que vencen los arrendamientos existentes—evitando que ingresos imaginarios del Año 1 inflen sus cifras. |
-| **Quedarse sin efectivo de renovación a mitad del proyecto** | **Calendario de CapEx Value-Add y Tiempo de Inactividad**: Registra el gasto de renovación mensual, la inactividad de unidades y las caídas de capital de trabajo para que nunca capte equity de menos. |
-| **Que el banco recorte su préstamo sin previo aviso** | **Dimensionador de Deuda Comercial con 4 Restricciones**: Prueba LTV, LTC, DSCR y Debt Yield simultáneamente (lógica Fannie Mae / Freddie Mac) y limita su préstamo al límite más estricto del prestamista. |
-| **Sufrir flujo de caja negativo inesperado** | **Pronóstico Mensual de Déficit Operativo**: Revela los valles exactos de flujo de caja durante las rotaciones intensivas de unidades para que conozca la reserva de efectivo realmente necesaria. |
-| **Evaluar mal el valor de refinanciamiento o de salida** | **Matriz de Salida con NOI Prospectivo y Sensibilidad**: Valora su salida sobre el NOI estabilizado prospectivo de 12 meses y somete a prueba de estrés cómo un cambio de 0.25%–1.00% en el Cap Rate altera su IRR y Múltiplo de Equity. |
-
----
-
-## Folleto del Bróker vs. Realidad: Por Qué la Lógica Preconstruida Se Paga por Sí Sola en la Operación #1
-
-En el real estate multifamily, **las operaciones rara vez fracasan por una fórmula de Excel rota—fracasan por el calendario operativo y las restricciones del prestamista.**
-
-Observe qué sucede cuando el mismo edificio de apartamentos de **$18,000,000** se analiza con un típico folleto de bróker frente a este modelo value-add automatizado:
-
-| Supuesto de Underwriting | Pro Forma Típica del OM del Bróker (Optimista) | Este Modelo Value-Add Automatizado (Realista) |
-| :--- | ---: | ---: |
-| **Precio de Adquisición** | $18,000,000 | $18,000,000 |
-| **IRR Apalancado Proyectado** | 19.2% *(Inflado)* | **12.8% *(Sometido a Prueba de Estrés)*** |
-| **Potencial de Renta de Mercado** | Aumento de renta inmediato del 100% desde el Día 1 | **Despliegue Por Fases Vinculado a Vencimientos de Arrendamientos** |
-| **Vacancia y Tiempo de Inactividad** | Solo 5% de vacancia física plana | **Registra Inactividad por Renovación y Loss-to-Lease** |
-| **Dimensionamiento del Préstamo Comercial** | Se asume 75% LTV | **Limitado Automáticamente por LTV, LTC, DSCR Mín. (1.25x) y Debt Yield** |
-| **Ritmo del CapEx Value-Add** | Actualización instantánea | **Desembolso de Construcción Por Fases en 24 Meses** |
-| **Método de Valoración de Salida** | Estados financieros T12 históricos | **NOI Estabilizado Prospectivo de 12M + Expansión del Cap Rate** |
-
-El edificio no cambió—solo cambió la matemática. **Detectar una sola exageración de 6.4% en el IRR antes de poner en riesgo el depósito de garantía paga este libro de trabajo miles de veces.**
-
----
-
-## 4 Escenarios de Alta Frecuencia Integrados Directamente en el Libro de Trabajo
-
-1. **Screening del Offering Memorandum (OM) en 5 Minutos:** Pegue el número de unidades, los ingresos T12 y el precio solicitado del bróker para comprobar de inmediato si la operación aún genera flujo de caja a las tasas de interés actuales.
-2. **Renovaciones Value-Add de Clase B y Clase C:** Modele mejoras interiores (p. ej., $12,000/unidad de CapEx por un aumento de renta de $250/mes) y vea exactamente qué tan rápido el flujo de caja renovado recupera su presupuesto de construcción.
-3. **Pruebas de Estrés de Tasas de Interés y del Prestamista:** Cambie la tasa de interés, la amortización o el DSCR mínimo en una sola celda para recalcular al instante el monto máximo del préstamo, el pago inicial requerido y la ocupación del punto de equilibrio.
-4. **Ingeniería Inversa de Su Precio Objetivo (Oferta Máxima):** ¿Apunta a un 8% de Cash-on-Cash o a un 15% de IRR Apalancado? Ajuste la celda del precio de adquisición hasta que el tablero alcance exactamente su umbral de retorno—y luego negocie con confianza.
-
----
-
-## Inicio Rápido: Ejecute un Underwriting Institucional en 4 Pasos (Cero Arrastre de Fórmulas)
-
-La matemática del real estate comercial es compleja, **pero usar este libro de trabajo no requiere ninguna habilidad de modelado en Excel.** Cada fórmula, límite de deuda y vínculo de flujo de caja a 60 meses está preconstruido y bloqueado tras bambalinas—nunca necesita escribir `XIRR`, `PV` ni arrastrar fórmulas entre columnas.
-
-1. **Pruebe Su Operación en 60 Segundos (Vista Previa Gratuita Opcional):** Abra la [Calculadora Multifamily Gratuita en el Navegador](https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/) para verificar el dimensionamiento de deuda base y el servicio de deuda.
-2. **Pegue Sus Entradas de Propiedad y Rent Roll:** En el libro de trabajo `.xlsx`, ingrese su precio de compra, costos de cierre, rent roll y gastos operativos en las pestañas de entrada designadas (`Control Panel`, `Rent Roll`, `Operations`).
-3. **Defina Su Ritmo Value-Add y las Condiciones del Préstamo:** Introduzca su presupuesto de renovación por unidad, la velocidad mensual de rotación de unidades, el aumento de renta objetivo y los límites del prestamista (LTV, DSCR, Debt Yield).
-4. **Lea Su Tablero Ejecutivo y Preséntelo con Confianza:** Revise el **IRR Apalancado, IRR Sin Apalancamiento, Múltiplo de Equity (MoIC), Retorno Cash-on-Cash Promedio, Yield-on-Cost Estabilizado y Sensibilidad de Salida**—listo para guardar por propiedad o recorrer con prestamistas y socios de equity.
-
-👉 **[Descargue la Plantilla Excel Completa de Underwriting Multifamily de 9 Pestañas (.XLSX) — Compra Única con Garantía de 30 Días](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add)**
-
----
-
-## Para Quién Está Diseñado Este Modelo
-
-Diseñado para inversores y operadores prácticos que quieren **claridad lista para el prestamista en minutos** sin un título en finanzas ni software mensual costoso:
-
-- **Inversores Multifamily Primerizos y House Hackers que Escalan a 5+ Unidades**: Dé el salto de los comparables residenciales al underwriting comercial impulsado por el NOI sin errores de novato.
-- **Pequeños Sindicadores y Sponsors Independientes de Operaciones (GPs)**: Filtre docenas de OMs de brókers por semana y presente proyecciones GP/LP limpias y transparentes que generen confianza en los inversores pasivos.
-- **Operadores de Apartamentos BRRRR y Value-Add**: Planifique con precisión los presupuestos de renovación, los valles de flujo de caja mensuales y los valores estabilizados de refinanciamiento/salida antes del cierre.
-- **Brókers y Asesores de Bienes Raíces Comerciales (CRE)**: Someta a prueba de estrés los precios de venta de los vendedores, verifique Cap Rates realistas y entregue a los compradores paquetes de underwriting creíbles.
-- **Analistas de Adquisiciones**: Reemplace hojas de cálculo heredadas frágiles e infladas por un flujo de trabajo `.xlsx` limpio, estandarizado y libre de macros.
-
-> **Nota Honesta Sobre el Alcance:** Este es un libro de trabajo de underwriting y apoyo a la decisión pre-adquisición. Usa 100% fórmulas nativas de Excel (cero VBA/macros) y no está destinado a reemplazar software de gestión de propiedades posterior al cierre como Yardi, AppFolio o RealPage.
-
----
-
-## Detalles Técnicos y Auditoría de Fórmulas
-
-<details>
-<summary><strong>Haga clic para expandir: Arquitectura de 9 Pestañas, 3 Trampas de Underwriting, Ejemplo Resuelto de 96 Unidades, Fórmulas y Reglas de Validación</strong></summary>
-
-### Arquitectura del Libro de Trabajo (9 Hojas de Cálculo Conectadas)
-
-El libro de trabajo impone una arquitectura estricta de tres capas que separa las entradas del usuario, los motores de cálculo dinámicos y los resultados de decisión:
+En el sector inmobiliario residencial, las ventas comparables cercanas («comps») fijan el precio. **En el segmento multifamiliar comercial (5 o más unidades), el inmueble se valora como si fuera un negocio:**
 
 ```text
-INPUT LAYER
-│
-├── Sheet 1   Control Panel           (Acquisition assumptions & market parameters)
-├── Sheet 2   Rent Roll Input         (Unit-level lease & rent baseline)
-└── Sheet 3   Operations Assumptions  (Vacancy, expenses & operating rules)
-              │
-              ▼
-CALCULATION LAYER
-│
-├── Sheet 4   Renovation Schedule     (Monthly value-add execution & CapEx drawdowns)
-├── Sheet 5   Debt Sizing Engine      (4-constraint institutional lender caps)
-├── Sheet 6   Monthly Cash Flow       (60-month operating & financing engine)
-└── Sheet 7   Exit Valuation          (Forward 12M NOI disposition analysis)
-              │
-              ▼
-OUTPUT LAYER
-│
-├── Sheet 8   Equity Returns          (Levered/Unlevered IRR, MoIC, Cash-on-Cash)
-└── Sheet 9   Dashboard               (Executive decision-support summary)
+Property Value = Stabilized Net Operating Income (NOI) / Market Cap Rate
 ```
 
----
+Como el valor está determinado por los ingresos y por las cuentas del prestamista, **las operaciones rara vez fracasan por una errata en Excel: fracasan por puntos ciegos ocultos de calendario y financiación** que los memorandos de oferta (OM) de los corredores convenientemente omiten.
 
-### Tres Trampas de Underwriting Integradas en el Motor
+Tanto si está analizando una **rehabilitación de 10 unidades dirigida por un contratista** como una **adquisición de 96 unidades**, estos son los **4 puntos ciegos comerciales** que este libro de Excel evita automáticamente:
 
-#### Trampa 1: La Renta de Mercado No Es la Renta Alcanzable desde el Día 1
-Los arrendamientos existentes fijan las rentas actuales hasta su vencimiento, y las renovaciones generan tiempo de inactividad. Ignorar la rotación de arrendamientos puede inflar el IRR Apalancado de **13.9%** a un ilusorio **20.8%** en un activo de 120 unidades.
+### 1. La ilusión del «aumento de alquiler del día 1» (punto ciego de calendario de ingresos)
+- **Lo que suponen los principiantes:** *«El alquiler de mercado es $250/month superior al alquiler actual, así que cobraré ese ingreso extra en cuanto cierre la operación.»*
+- **La realidad del sector:** Los contratos de arrendamiento de los inquilinos actuales fijan legalmente los alquileres vigentes hasta su vencimiento. Incluso si su equipo de renovación es rápido, solo podrá capturar alquileres más altos a medida que venzan los contratos y se liberen las unidades.
+- **Cómo le protege este modelo:** En lugar de fingir ingresos inmediatos, el libro de Excel escalona las subidas de alquiler según los vencimientos de los contratos y la capacidad mensual de renovación, mostrando el flujo de caja real del primer año en lugar de una fantasía inflada.
 
-| Supuesto | Modelo Ingenuo | Este Modelo |
+### 2. La trampa de la «hemorragia de efectivo por renovación» (punto ciego del contratista y del CapEx)
+- **Lo que suelen pasar por alto contratistas y rehabilitadores:** Conoce exactamente su coste por unidad en armarios, suelos y pintura ($12,000/unit). Lo que sorprende a los operadores es la **hemorragia de efectivo por tiempo de inactividad**: pagar íntegramente hipoteca, impuestos y seguros mientras las unidades permanecen vacías durante la obra.
+- **Cómo le protege este modelo:** Un motor de renovación mes a mes vincula el ritmo de entrega de unidades, la vacancia por inactividad y los desembolsos de CapEx directamente con su estado de flujo de caja, indicándole la reserva exacta de capital de trabajo que necesita para no quedarse sin liquidez a mitad del proyecto.
+
+### 3. El impacto financiero del «el banco dice no» (punto ciego de DSCR y rentabilidad de la deuda del prestamista)
+- **Lo que suponen los principiantes:** *«Aportaré el 25 % y obtendré un préstamo comercial con un ratio préstamo/valor (LTV) del 75 %.»*
+- **La realidad del sector:** Los prestamistas comerciales no prestan basándose solo en el LTV. Especialmente cuando los tipos de interés están elevados, los bancos evalúan cuatro restricciones a la vez: **LTV, ratio préstamo/coste (LTC), ratio de cobertura del servicio de deuda (DSCR) y rentabilidad de la deuda (Debt Yield)**, y limitan su préstamo a la cifra **más baja** de las cuatro. Si el flujo de caja actual del inmueble solo sostiene un préstamo del 62 %, de repente tendrá que aportar un 13 % más de efectivo a la mesa de cierre.
+- **Cómo le protege este modelo:** Pegue aquí los ingresos del inmueble y las condiciones del préstamo, y el motor integrado de dimensionamiento de deuda comprueba los cuatro límites del prestamista en paralelo, fijando su financiación al techo real del banco antes de hacer una oferta.
+
+### 4. El error del «valor de salida equivocado» (punto ciego de disposición y tasa de capitalización)
+- **Lo que pasan por alto los principiantes:** Valorar su reventa o refinanciación con ingresos obsoletos de los últimos 12 meses (T12) distorsiona el potencial de su inversión de creación de valor, mientras que suponer que las tasas de capitalización de salida se mantienen estables ignora el riesgo de mercado.
+- **Cómo le protege este modelo:** El módulo de salida valora su edificio estabilizado usando el **NOI proyectado a 12 meses vista (Forward 12-Month NOI)**, tal como lo hacen los compradores institucionales y los tasadores, e incorpora una comprobación automática de sensibilidad de la tasa de capitalización para que vea su margen de seguridad si las tasas de mercado se amplían.
+
+### Comprobación de la realidad: folleto inflado del corredor frente a este modelo sometido a pruebas de estrés
+
+Esto es lo que ocurre cuando se analiza exactamente la misma adquisición de un apartamento con la lógica real del sector antes de depositar el dinero de la señal:
+
+| Métrica de suscripción | Folleto estándar del corredor (ficción del mejor caso) | Este modelo automatizado de Excel (matemáticas del mundo real) |
 | :--- | ---: | ---: |
-| Unidades | 120 | 120 |
-| Marcado a Mercado Inmediato | Sí | No |
-| Promedio de Arrendamiento Restante | Ignorado | 14 meses |
-| IRR Apalancado | 20.8% | **13.9%** |
+| **Precio de venta / adquisición** | $18,000,000 | $18,000,000 |
+| **TIR apalancada proyectada** | 19.2 % *(inflada)* | **12.8 % *(financiable y con pruebas de estrés)*** |
+| **Subidas de alquiler (potencial de GPR)** | 100 % del alquiler de mercado el día 1 | **Escalonada según vencimientos de contratos y rotación de unidades** |
+| **Vacancia y tiempo de inactividad** | 5 % fijo de vacancia física | **Vacancia física + inactividad por rehabilitación + pérdida por contrato** |
+| **Importe del préstamo comercial** | Suposición de LTV del 75 % sin verificar | **Limitado automáticamente por LTV, LTC, DSCR mínimo y Debt Yield** |
+| **Ejecución de la renovación** | Se supone una mejora instantánea | **Calendario escalonado de desembolsos de CapEx de 24 meses** |
+| **Valoración de salida / refinanciación** | T12 sin ajustar | **NOI estabilizado a 12 meses vista + prueba de estrés de tasa de capitalización** |
 
-```excel
-Loss_to_Lease = Current_Market_Rent - Current_Actual_Rent
-/* Released dynamically according to Lease_End_Month and renovation downtime */
-```
-
-#### Trampa 2: El LTV por Sí Solo No Determina la Capacidad de Endeudamiento
-Los prestamistas comerciales dimensionan los préstamos según la más estricta de cuatro restricciones simultáneas. Asumir un 75% LTV ($15.0M) cuando el Debt Yield limita el financiamiento a **$11.8M** deja un **déficit de equity inesperado de $3.2M**.
-
-| Restricción del Prestamista | Préstamo Máximo |
-| :--- | ---: |
-| LTV | $15.0M |
-| LTC | $14.2M |
-| DSCR | $12.7M |
-| Debt Yield | **$11.8M (Restricción Vinculante)** |
-
-```excel
-Final_Loan_Amount = MIN(LTV_Sized_Loan, LTC_Sized_Loan, DSCR_Sized_Loan, Debt_Yield_Sized_Loan)
-```
-
-#### Trampa 3: Los Valores de Salida Dependen del Ingreso Estabilizado Prospectivo
-Capitalizar el NOI histórico del Año 5 en lugar del NOI estabilizado prospectivo de 12 meses fija mal el precio de las propiedades reposicionadas y distorsiona los retornos de equity proyectados en cientos de puntos base.
-
-```excel
-Gross_Sale_Value = Forward_12M_NOI / Exit_Cap_Rate
-```
+El edificio no cambió; solo cambió el rigor del análisis. Al integrar estas reglas directamente en la hoja de cálculo, **obtiene claridad de nivel bancario y credibilidad inmediata ante prestamistas y socios, sin pasar semanas aprendiendo a construir modelos financieros.**
 
 ---
 
-### Escenario de Ejemplo Resuelto (Adquisición Value-Add de 96 Unidades)
+## 📊 Puntos de dolor frente a soluciones automatizadas integradas
 
-| Categoría | Entradas y Resultados Clave | Valor |
-| :--- | :--- | ---: |
-| **Adquisición** | Precio de Compra / Costos de Cierre / Presupuesto de Renovación | $18,000,000 / 2.0% / $1,920,000 |
-| **Tenencia y Salida** | Periodo de Tenencia / Cap Rate de Salida | 5 Años / 5.75% |
-| **Operaciones** | Renta Actual / Renta de Mercado / Prima de Renovación | $1,250 / $1,520 / +$225/mes |
-| **Vacancia** | Vacancia Física / Mora (Bad Debt) | 5.0% / 1.5% |
-| **Dimensionamiento de Deuda** | LTV ($13.5M) / LTC ($14.1M) / DSCR ($12.3M) / Debt Yield ($11.9M) | **Préstamo Final: $11.9M** |
-| **Crecimiento del NOI** | NOI del Año 1 -> NOI Estabilizado | $1.18M -> $2.04M |
-| **Salida y Retornos** | Valor de Salida / IRR Apalancado / Múltiplo de Equity | **$35.5M / 15.6% / 2.09x** |
-| **Flujo de Caja** | Cash-on-Cash Promedio / Yield-on-Cost Estabilizado | **9.4% / 9.3%** |
-
-**Interpretación de la Decisión:** Esta adquisición supera los umbrales objetivo solo si la duración de la renovación se mantiene por debajo de 30 meses, los Cap Rates de salida permanecen por debajo de 6.00%, las primas de renta logradas superan los $175/unidad/mes y los pisos de Debt Yield del prestamista se mantienen por debajo de 9.0%.
+| Error de alta riesgo en la operación | Función automatizada dentro de este libro de Excel |
+| :--- | :--- |
+| **Pagar demasiado por un edificio de apartamentos** | El **rastreador de tasa de capitalización de entrada y rentabilidad sobre coste** le permite trabajar hacia atrás desde su beneficio objetivo para hallar su precio máximo real de oferta. |
+| **Confiar en las proyecciones optimistas de alquiler del vendedor** | El **analizador de rent roll y pérdida por contrato** compara los contratos reales con los alquileres de mercado por unidad para que los ingresos crezcan de forma realista. |
+| **Quedarse sin efectivo a mitad de la renovación** | El **rastreador de ritmo mensual de CapEx y déficit de efectivo** pronostica los requerimientos máximos de liquidez durante las rotaciones intensivas de unidades. |
+| **Sorpresas en el análisis de crédito del préstamo** | El **dimensionador de deuda senior de 4 restricciones** comprueba automáticamente LTV, LTC, DSCR y Debt Yield al mismo tiempo. |
+| **Adivinar si la rehabilitación se amortiza** | El **panel de ROI y recuperación de la creación de valor** comprueba si su presupuesto de rehabilitación por unidad genera suficiente incremento de alquiler para justificar la obra. |
+| **Presentación poco profesional a prestamistas o socios** | El **panel de resumen ejecutivo** genera gráficos de TIR, Cash-on-Cash, múltiplo de capital y NOI limpios y auditables, listos para exportar en PDF. |
 
 ---
 
-### Referencia de Fórmulas Fundamentales
+## ⚖️ Calculadora gratuita en el navegador frente al libro completo de Excel: ¿cuál necesita?
+
+Creamos ambas herramientas para que trabajen juntas: use la herramienta web gratuita para descartar malas operaciones en 60 segundos y utilice el libro de Excel cuando vaya en serio con números reales, gestión de una cartera de operaciones o presentaciones a un prestamista o socio.
+
+| Capacidad | Herramienta gratuita de cribado en el navegador | Modelo completo de Excel automatizado (.XLSX) |
+| :--- | :---: | :---: |
+| **Mejor uso** | Comprobación rápida de 1 minuto sobre un folleto de corredor | Análisis completo de adquisición, presupuestación y presentaciones a prestamistas/socios |
+| **Sin inicio de sesión / uso inmediato** | Sí (se ejecuta en el navegador) | Sí (archivo de Excel de escritorio 100 % local) |
+| **Comprobación rápida de NOI, préstamo y rentabilidad** | Incluida | Incluida |
+| **Rent roll unidad por unidad y vencimiento de contratos** | — | **Calendario completo automatizado** |
+| **Motor mes a mes de renovación y hemorragia de efectivo** | Estimación básica | **Previsión completa de flujo de caja de más de 60 meses** |
+| **Dimensionador completo de deuda con 4 restricciones (LTV/LTC/DSCR/DY)** | Solo resumen | **Motor completo de pruebas de estrés del prestamista** |
+| **Guardar operaciones ilimitadas y propiedad sin conexión** | — | **Copias locales ilimitadas (sin cuota mensual de SaaS)** |
+| **Fórmulas desbloqueadas y auditables (sin VBA/macro)** | — | **100 % transparente y personalizable** |
+| **Corrección de errores y actualizaciones continuas** | Incluidas | **Incluidas + garantía de devolución de 30 días** |
+
+¿Por qué pagar **$150–$300 cada mes** por un software CRE empresarial complejo cuando solo analiza un puñado de operaciones al mes? Sea propietario de un motor de Excel ligero, transparente y mantenido profesionalmente a un **precio único y asequible para pymes**.
+
+👉 [**Mejore al modelo completo de Excel sin bloquear: descarga inmediata**](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add)
+
+---
+
+## 👥 Para quién se ha creado
+
+- **Primeros compradores de inmuebles multifamiliares e inversores residenciales que escalan (5 o más unidades):** haga la transición sin problemas de los comparables residenciales a la valoración comercial del NOI sin tropezar con la jerga institucional ni con hojas de cálculo caseras que se rompen.
+- **Contratistas y rehabilitadores pequeños y medianos que entran en el mercado multifamiliar de creación de valor:** ya conoce los presupuestos de construcción y los calendarios de renovación; introduzca sus cifras reales de rehabilitación en este motor financiero para verificar el beneficio de la operación, calcular reservas de efectivo y presentar su proyecto a socios de capital con confianza.
+- **Promotores de operaciones prácticos, socios generales (GP) y sindicadores:** cribe más de 50 memorandos de oferta de corredores por semana hasta quedarse con las pocas operaciones que realmente cuadran, y exporte resúmenes limpios de rentabilidad GP/LP para inversores.
+- **Corredores y asesores de bienes raíces comerciales (CRE):** someta a pruebas de estrés los precios de venta del vendedor, valide el potencial de creación de valor y comparta pro formas creíbles que resistan el escrutinio de compradores y prestamistas.
+
+*(Nota: este es un libro de Excel de análisis financiero previo a la adquisición y de apoyo a la decisión. No contiene macros/VBA y no sustituye al software de gestión inmobiliaria posterior al cierre, como AppFolio, Buildium o Yardi.)*
+
+---
+
+## 🎯 4 escenarios reales en los que esta plantilla se amortiza el primer día
+
+1. **Filtrado de memorandos de oferta (OM) en 5 minutos:** un corredor envía un PDF de 40 páginas que promete una «operación de creación de valor con una TIR del 20 %». Pegue el número de unidades, los ingresos actuales y el precio de venta en las celdas de entrada para verificar en minutos si la operación realmente genera flujo de caja con los tipos de interés actuales.
+2. **Presupuestación de rehabilitación para contratistas y creación de valor:** ¿está evaluando un edificio de apartamentos de clase B o C construido entre 1970 y 1990? Introduzca su coste de rehabilitación por unidad (p. ej., $12,000/unit), la capacidad mensual del equipo (p. ej., 4 units/month) y la subida de alquiler esperada ($250/month) para ver el ROI real de la renovación y el desembolso máximo de efectivo.
+3. **Pruebas de estrés de tipos de interés y del prestamista:** compruebe cómo una subida de +0.50% en los tipos o un requisito de DSCR más estricto de 1.25x cambian el importe máximo de su préstamo y el pago inicial requerido antes de firmar una carta de intención (LOI).
+4. **Ingeniería inversa de su precio máximo de oferta (precio de adquisición):** deje de adivinar cuánto ofrecer. Ajuste la celda del precio de adquisición hasta que el panel alcance exactamente su rentabilidad objetivo (p. ej., 8 % Cash-on-Cash o 15 % TIR) y obtendrá un precio de oferta respaldado por datos para presentar al vendedor.
+
+---
+
+## 🚀 Inicio rápido: de los números en bruto a la claridad bancaria en 4 pasos
+
+No necesita escribir fórmulas `XIRR`, `PMT` o `INDEX/MATCH`; **ni siquiera tiene que arrastrar fórmulas por las columnas**. Cada capa de cálculo está cableada de antemano detrás de celdas de entrada claramente marcadas.
+
+1. **Haga una comprobación rápida de 60 segundos (gratis):** abra la [calculadora web interactiva gratuita de multifamiliares](https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/) e introduzca el precio de venta, el NOI actual y las condiciones aproximadas del préstamo para ver si la operación merece un análisis más profundo.
+2. **Pegue los datos de su inmueble y de la rehabilitación en Excel:** descargue el [modelo completo de Excel automatizado](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add), pegue la base de su rent roll, los gastos operativos, el presupuesto de renovación por unidad y el ritmo mensual de rehabilitación en las pestañas de entrada.
+3. **Somete a pruebas de estrés la deuda y los supuestos de salida:** ajuste los tipos de interés, los límites de DSCR/Debt Yield y las tasas de capitalización de salida para probar el riesgo a la baja en segundos.
+4. **Revise y exporte su panel de decisión:** inspeccione al instante la **TIR apalancada, la TIR sin apalancar, el múltiplo de capital (MoIC), la rentabilidad media Cash-on-Cash, la rentabilidad estabilizada sobre coste y el efectivo máximo requerido**, listo para abandonar malas operaciones o presentar las buenas a prestamistas y socios.
+
+---
+
+## 📐 Detalles técnicos, arquitectura del libro de Excel y ejemplo práctico
 
 <details>
-<summary>Motor de Dimensionamiento de Deuda</summary>
+<summary><strong>Haga clic para expandir: arquitectura de 9 hojas, ejemplo práctico completo de 96 unidades, lógica de fórmulas y reglas de auditoría</strong></summary>
+
+---
+
+### Arquitectura del libro de Excel (separación estricta en 3 capas)
+
+```text
+INPUT LAYER (User Data Only)
+│
+├── Sheet 1   Control Panel
+├── Sheet 2   Rent Roll Input
+└── Sheet 3   Operations Assumptions
+              │
+              ▼
+CALCULATION LAYER (100% Automated — Zero Manual Edits Needed)
+│
+├── Sheet 4   Renovation Schedule
+├── Sheet 5   Debt Sizing Engine
+├── Sheet 6   Monthly Cash Flow Engine
+└── Sheet 7   Exit Valuation
+              │
+              ▼
+OUTPUT LAYER (Decision & Presentation Ready)
+│
+├── Sheet 8   Equity Returns
+└── Sheet 9   Dashboard
+```
+
+| Hoja | Función |
+| :--- | :--- |
+| **Control Panel** | Precio de adquisición, costes de cierre, periodo de tenencia y parámetros de financiación |
+| **Rent Roll** | Base de vencimientos de contratos por unidad y alquileres actuales frente a alquileres de mercado |
+| **Operations** | Vacancia, deuda incobrable, gastos operativos y supuestos de inflación |
+| **Renovation** | Calendario mensual de rotación de unidades de creación de valor y desembolsos de CapEx |
+| **Debt Engine** | Dimensionamiento simultáneo de las restricciones LTV, LTC, DSCR y Debt Yield |
+| **Cash Flow** | Previsión mensual de flujo de caja operativo, de capital y de servicio de deuda |
+| **Exit** | Valoración de disposición basada en el NOI a 12 meses vista e ingresos netos por venta |
+| **Equity Returns** | TIR apalancada/sin apalancar, múltiplo de capital (MoIC) y Cash-on-Cash |
+| **Dashboard** | Resumen visual ejecutivo para decisiones rápidas de seguir/abandonar |
+
+---
+
+### Ejemplo práctico completo: adquisición de un apartamento de 96 unidades con creación de valor
+
+#### Entradas de adquisición y operación
+
+| Parámetro de entrada | Valor |
+| :--- | ---: |
+| Precio de compra | $18,000,000 |
+| Costes de cierre | 2.0% |
+| Presupuesto de renovación ($20,000/unit) | $1,920,000 |
+| Periodo de tenencia / tasa de capitalización de salida | 5 Years / 5.75% |
+| Alquiler medio actual / alquiler de mercado | $1,250 / $1,520 |
+| Prima de alquiler tras la renovación | +$225 / unit / month |
+| Vacancia física / deuda incobrable | 5.0% / 1.5% |
+
+#### Resultado del dimensionamiento de deuda senior con múltiples restricciones
+
+| Restricción del prestamista | Préstamo máximo admitido |
+| :--- | ---: |
+| Límite de LTV | $13.5M |
+| Límite de LTC | $14.1M |
+| Límite de DSCR | $12.3M |
+| **Límite de Debt Yield (restricción vinculante)** | **$11.9M** |
+
+**Importe final financiable del préstamo:** `$11.9M` *(limitado automáticamente por la restricción más estricta)*
+
+#### Principales resultados de inversión
+
+| Métrica de decisión | Resultado |
+| :--- | ---: |
+| NOI del año 1 | $1.18M |
+| NOI estabilizado | $2.04M |
+| Valor de salida proyectado | $35.5M |
+| **TIR apalancada** | **15.6%** |
+| **Múltiplo de capital (MoIC)** | **2.09x** |
+| **Cash-on-Cash medio** | **9.4%** |
+| **Rentabilidad estabilizada sobre coste** | **9.3%** |
+
+**Conclusión sobre sensibilidad:** esta operación solo sigue siendo atractiva si la renovación se completa en menos de 30 meses, las tasas de capitalización de salida se mantienen por debajo del 6.00 %, las primas de alquiler conseguidas superan $175/unit/month y los requisitos de Debt Yield del prestamista se mantienen por debajo del 9.0 %.
+
+---
+
+### Referencia de fórmulas principales
+
+<details>
+<summary>Motor de dimensionamiento de deuda</summary>
 
 ```excel
 LTV_Loan        = Purchase_Price * Max_LTV
 LTC_Loan        = Project_Cost * Max_LTC
 DSCR_Loan       = PV(Interest_Rate/12, Amortization_Months, NOI/DSCR/12)
 Debt_Yield_Loan = NOI / Debt_Yield
+
 Final_Loan      = MIN(LTV_Loan, LTC_Loan, DSCR_Loan, Debt_Yield_Loan)
 ```
 
 </details>
 
 <details>
-<summary>Motores de Renovación y Flujo de Caja</summary>
+<summary>Motor de renovación y vencimiento de contratos</summary>
 
 ```excel
-Cumulative_Renovated_Units = MIN(Total_Units, (Timeline - Start_Month) * Monthly_Capacity)
+Loss_to_Lease = Current_Market_Rent - Current_Actual_Rent  (released by Lease_End_Month)
 
-EGI = Rental_Income - Vacancy - Bad_Debt + Other_Income
-NOI = EGI - Operating_Expenses
+Cumulative_Renovated_Units = MIN(Total_Units, (Timeline - Start_Month) * Monthly_Capacity)
 ```
 
 </details>
 
 <details>
-<summary>Valoración de Salida y Retornos de Equity</summary>
+<summary>Flujo de caja mensual y valoración de salida</summary>
 
 ```excel
+EGI = Rental_Income - Vacancy - Bad_Debt + Other_Income
+NOI = EGI - Operating_Expenses
+
 Exit_Value        = Forward_12M_NOI / Exit_Cap_Rate
 Net_Sale_Proceeds = Exit_Value - Selling_Costs - Loan_Balance
+```
 
-Levered_IRR       = XIRR(Levered_Cashflows, Dates)
-MoIC              = Positive_Cashflows / Initial_Equity
+</details>
+
+<details>
+<summary>Rentabilidad del capital</summary>
+
+```excel
+Levered_IRR = XIRR(Levered_Cashflows, Dates)
+MoIC        = Positive_Cashflows / Initial_Equity
 ```
 
 </details>
 
 ---
 
-### Reglas de Validación y Auditoría Integradas
+### Comprobaciones de auditoría y validación integradas
 
-| Campo | Regla de Validación | Comportamiento de Error / Alerta |
+| Campo | Regla de validación | Comportamiento de alerta |
 | :--- | :--- | :--- |
-| Precio de Compra | Debe ser `> 0` | Parada estricta |
-| Periodo de Tenencia | De `1` a `10` años | Error de validación |
-| Cap Rate de Salida | Al menos el Cap Rate de Entrada (`>=`) | Advertencia de sensibilidad |
-| LTV Máximo | Hasta `75%` (`<=`) | Advertencia de apalancamiento |
-| DSCR Mínimo | Al menos `1.20x` (`>=`) | Alerta de fallo de restricción |
-| Debt Yield | Al menos `8.00%` (`>=`) | Alerta de fallo de restricción |
-| Requerimiento de Equity | Debe ser `> 0` | Parada estricta |
-| DSCR Mensual | Al menos `1.05x` (`>=`) | Advertencia de covenant |
-| Unidades en Renovación | No puede exceder el Total de Unidades (`<=`) | Error de validación |
-| Conciliación del NPV | Cuadre exacto | Bandera de verificación de auditoría |
+| Precio de compra | `> 0` | Parada obligatoria |
+| Periodo de tenencia | `1 to 10 years` | Error de validación |
+| Tasa de capitalización de salida | `>= Entry Cap` | Advertencia |
+| LTV máximo | `<= 75%` | Advertencia |
+| DSCR mínimo | `>= 1.20x` | Fallo de restricción |
+| Debt Yield | `>= 8.00%` | Fallo de restricción |
+| Requisito de capital propio | `> 0` | Parada obligatoria |
+| DSCR mensual | `>= 1.05x` | Advertencia de pacto |
+| Unidades en renovación | `<= Total Units` | Error de validación |
+| Conciliación del VAN | Exact match | Fallo de auditoría |
 
 </details>
 
 ---
 
-## Acerca de Theseus Workshop
+## 🏗️ Construya su completo kit de decisiones inmobiliarias y de construcción (Theseus Workshop)
 
-Construyo **kits de herramientas de decisión Excel plug-and-play** para decisiones de negocio y bienes raíces de alto riesgo donde hay demasiadas variables en movimiento para gestionarlas de memoria—sin obligarle a aprender ingeniería financiera ni a pagar cuotas recurrentes de SaaS.
+En **Theseus Workshop** creamos motores de decisión en Excel ligeros, prácticos y económicos para pequeñas y medianas empresas, contratistas y operadores que trabajan sobre el terreno. No debería tener que pagar suscripciones SaaS empresariales solo para obtener cifras fiables para decisiones comerciales cotidianas.
 
-Cada libro de trabajo responde una pregunta práctica:
+Cada libro de Excel insignia que lanzamos se **mantiene activamente**: corregimos continuamente errores de casos límite y mejoramos la usabilidad del flujo de trabajo a partir de comentarios reales de los usuarios para ganarnos su confianza a largo plazo.
 
-> **¿Qué números críticos deben estar en un solo lugar limpio—sin configuración manual—para que pueda tomar la próxima decisión de negocio con confianza en minutos?**
+### Plantillas relacionadas de construcción y bienes raíces
 
-👉 **Explore las más de 25 plantillas Excel listas para usar:** [**Visite Theseus Workshop**](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20funnel&utm_content=multifamily-value-add)
+Combine este modelo de suscripción de multifamiliares con nuestras herramientas complementarias para cálculo de costes de construcción, viabilidad de terrenos, financiación y control de flujo de caja:
 
-## Más Kits de Herramientas de Decisión de Negocio Listos para Usar
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *¿Qué trabajos y clientes de contratistas son realmente rentables?* Conecta presupuestos, ejecución de obra y costes reales en un único flujo de rentabilidad para contratistas.
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *¿Cuál es el precio máximo del terreno que aún deja un margen financiable?* Evalúa comparables de terrenos, presupuestos de construcción y umbrales de beneficio sobre coste.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *¿Cuánto vale realmente una propiedad según distintos métodos de valoración?* Compara varios enfoques de valoración con modelado fiscal y de CapEx.
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *¿Qué estructura de préstamo puente o de transición residencial funciona mejor?* Dimensiona y compara escenarios de financiación de rehabilitación a corto plazo y préstamos puente.
+- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *¿Alcanzará su obra residencial el margen objetivo tras el despilfarro y las variaciones de tarifas de oficios?* Separa las cantidades físicas de las tarifas volátiles de los oficios para obtener cotizaciones precisas.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — *¿Por qué el efectivo siempre está justo incluso en proyectos rentables?* Pronostica la liquidez móvil ante cambios en los calendarios de desembolso y en los gastos.
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *¿Se reparten los gastos compartidos de forma justa entre propiedades o sociedades?* Distribuye con limpieza las facturas de proveedores entre múltiples entidades y activos.
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *¿Cuánto se debe realmente a cada socio o inversor?* Realiza el seguimiento de la propiedad de un fondo de varios inversores mediante contabilidad basada en NAV.
 
-### Bienes Raíces, Propiedades y Construcción
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** *(Gratis / $0+)* — ¿A qué precio máximo de terreno se convierte un desarrollo residencial o una construcción de casas adosadas en una inversión bancable?
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — ¿Cuánto vale un inmueble según múltiples métodos de valoración, reglas fiscales y escenarios de CapEx?
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — ¿Qué estructura de préstamo puente o fix-and-flip es sostenible bajo distintos supuestos de prestatario y garantía?
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — ¿Qué proyectos y clientes de contratistas son realmente rentables tras los costos reales de obra?
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — ¿Alcanzará una construcción residencial en el Reino Unido su margen objetivo cuando cambien las tarifas de los oficios, los factores de desperdicio y la logística del sitio?
+👉 **Explore la tienda completa:** [**Descubra todos los kits de decisión en Excel listos para usar en TheseusWorkshop.com**](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20funnel&utm_content=multifamily-value-add)
 
-### Flujo de Caja, Presupuestos y Finanzas de Startups
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — ¿Por qué siempre falta efectivo, y cuándo caerá la liquidez la próxima vez?
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — ¿Cómo fluyen las decisiones operativas y de financiamiento a través de su P&L, Balance y Flujo de Caja integrados?
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — ¿Dónde se están mezclando las finanzas personales y las del negocio?
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — ¿Qué le corresponde realmente a cada inversor según el momento de entrada y el NAV actual?
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — ¿Puede permitirse las contrataciones y el marketing de este mes sin quemar su runway?
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — ¿Se quedará sin caja el crecimiento antes de que las cohortes de clientes paguen?
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — ¿Qué se debe realmente hoy tras años de transferencias informales e intereses acumulados?
+<details>
+<summary><strong>Explore más herramientas de negocio y finanzas para pymes en la biblioteca de Theseus Workshop (más de 20 plantillas adicionales)</strong></summary>
 
-### Rentabilidad de E-Commerce, Retail y Marketplaces
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — ¿Qué pedidos ganan dinero realmente tras envíos, comisiones de pago y comisiones del marketplace?
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — ¿Qué compromisos de inventario y publicidad provocarán un problema de caja en las próximas 12 semanas?
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — ¿Es cada tienda Shopify realmente rentable una vez conciliados el COGS por SKU, los cargos bancarios y el OPEX compartido?
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — ¿Qué productos y palabras clave impulsaron realmente los cambios de rendimiento de Amazon de esta semana?
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — ¿Cuál es el margen neto real por SKU tras el flete, los aranceles y las deducciones de los minoristas?
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Prevea escenarios integrados de estado de resultados, balance y flujo de caja.
+- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Separe los flujos de caja personales y empresariales en presupuestos con seguimiento independiente.
+- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — Concilie transferencias de fondos a largo plazo e intereses acumulados en un saldo actual claro.
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Reparta los costes corporativos compartidos entre centros operativos manteniendo la conciliación de las fuentes.
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Mida la rentabilidad de operaciones comerciales en múltiples divisas tras los efectos del tipo de cambio.
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calcule costes de importación por SKU, coste de atención al cliente y cascadas de margen neto.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Concilie los costes de importación estimados en pedidos con el flete, aranceles, tipos de cambio y deducciones reales del minorista.
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Calcule precios paramétricos de etiquetas entre tramos de descuento por cantidad.
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Asigne mano de obra de fábrica, servicios, costes generales y materiales a cada SKU.
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Conecte el coste de recetas, ventas, inventario y gastos operativos en una única cuenta de pérdidas y ganancias del negocio.
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Mida la rentabilidad del transporte por expedición en operaciones con divisas mixtas.
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Consolide el despacho de aduanas y la ejecución de flotas en rentabilidad por contenedor.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconstruya la rentabilidad real por pedido en pagos y comisiones de comercio electrónico multicanal.
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Conecte ventas de Shopify, gasto publicitario, movimientos bancarios e inventario en una previsión de efectivo a 12 semanas.
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Concilie exportaciones de Shopify de varias tiendas con el coste de ventas por SKU, los gastos operativos y los extractos bancarios.
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Convierta los informes SQP de Amazon Seller Central y de Sellerboard en revisiones semanales normalizadas del negocio.
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Gestione los ajustes de precios mediante barreras de protección configurables.
+- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Realice el seguimiento semanal del consumo de efectivo, la variación en cascada de MRR/ARR y la autonomía financiera.
+- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Prevea el consumo plurianual de efectivo, la economía unitaria y la dilución por financiación.
+- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Calcule los costes por expedición de viajes, la liquidación de cuentas por cobrar/pagar y el flujo de caja en múltiples divisas.
 
-### Fijación de Precios, Manufactura y Asignación de Costos
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — ¿Qué precios al por mayor preservan el margen tras flete, aranceles, condiciones de pago y tipo de cambio?
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — ¿Qué SKUs son rentables tras mano de obra de fábrica, servicios, overhead e ingredientes?
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — ¿Qué debe cotizar en cada nivel de cantidad para seguir siendo competitivo y rentable?
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — ¿Ha cambiado suficiente la demanda real para justificar un ajuste de precios?
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — ¿Se asignan de forma justa las facturas compartidas de proveedores entre entidades y activos operativos?
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — ¿Cuánto del margen del edificio es real frente a lo distorsionado por la asignación de costos corporativos?
-
-### Logística, Comercio Transfronterizo y Operaciones de Servicios
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — ¿Qué flujos de comercio transfronterizo siguen siendo rentables tras los movimientos cambiarios?
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — ¿Qué reservas de flete generan realmente beneficio entre monedas mixtas, tarifas y costos de contenedores?
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — ¿Qué contenedores y clientes son rentables a través de las operaciones de aduanas y flota?
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — ¿Es una cafetería o panadería realmente rentable tras los costos de recetas, mano de obra y gastos operativos diarios?
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — ¿Qué reservas de tours generan beneficio neto y flujo de caja positivo entre distintas monedas?
+</details>
 
 ---
 
-## Preguntas, Comentarios y Novedades del Producto
+## 🔄 Actualizaciones continuas, preguntas y comentarios
 
-Este repositorio da soporte al **Multifamily Value-Add Acquisition Model**. Use los canales siguientes para mantener separados los errores técnicos de las preguntas de uso y las ideas de nuevas plantillas:
+Este libro de Excel es uno de nuestros productos insignia y se mantiene activamente. Si encuentra un problema de cálculo en un caso límite, tiene una pregunta sobre cómo aplicarlo a su operación o desea solicitar una mejora del flujo de trabajo, escríbanos en cualquier momento:
 
-- **Preguntas y ayuda de uso:** [Preguntas y Respuestas de la Comunidad de Theseus Workshop](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Sugiera una mejora o una nueva plantilla:** [Comparta una idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Siga los anuncios del producto:** [Novedades del Producto](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Informe de un error técnico reproducible:** Abra un [Reporte de Error](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model/issues/new?template=bug-report.yml) con su versión de Excel/navegador, el área del flujo de trabajo, el resultado esperado frente al obtenido y pasos de ejemplo sintéticos.
+- **Preguntas y ayuda de uso:** [Abra una discusión](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas de flujo de trabajo y solicitudes de funciones:** [Comparta una idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Corrección de errores y actualizaciones del producto:** [Siga las actualizaciones del producto](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Informar de un error:** use el formulario de incidencias **Report a bug** en este repositorio. Incluya la versión del libro de Excel, la hoja/flujo de trabajo afectado, el resultado esperado frente al real y los pasos para reproducirlo.
 
-### Aviso de Privacidad y Manejo de Datos
+*No envíe rent rolls reales, datos de inquilinos, direcciones de propiedades, correspondencia con prestamistas, memorandos de oferta, registros de inversores ni supuestos de adquisición confidenciales. Utilice siempre propiedades ficticias y datos sintéticos.*
 
-No publique rent rolls reales, datos de inquilinos, direcciones de propiedades, correspondencia con prestamistas, offering memoranda, registros de inversores, exportaciones contables, credenciales ni supuestos confidenciales de adquisición en issues o discusiones públicas de GitHub. Use solo propiedades ficticias y cifras sintéticas.
+## Aviso de privacidad y tratamiento de datos
 
-Para las herramientas basadas en navegador, no infiera el comportamiento de almacenamiento, transmisión o retención de datos solo desde la interfaz de usuario. Revise la implementación actual y las notas aplicables de manejo de datos antes de probar con datos reales del negocio. Ante la duda, use solo datos sintéticos.
+Cuando informe de un problema, utilice ejemplos sintéticos o debidamente anonimizados. No publique libros de Excel sin procesar, registros de clientes / proveedores / empleados / inquilinos / propiedades / inversores / producción / nóminas / transacciones, datos comerciales confidenciales, credenciales ni capturas de pantalla con información sensible en problemas o discusiones públicos de GitHub.
+
+En el caso de las herramientas basadas en el navegador, no infiera el comportamiento de almacenamiento, transmisión ni retención de datos a partir únicamente de la interfaz de usuario. Revise la implementación actual y las notas aplicables sobre tratamiento de datos antes de probar con datos empresariales reales. En caso de duda, utilice únicamente datos sintéticos.
 
 ## Licencia
 
-Este proyecto está licenciado bajo la **Apache License 2.0**.
+Este proyecto está licenciado bajo la **licencia Apache 2.0**.
 
-Puede usar, modificar, distribuir y adaptar este proyecto libremente bajo los términos de la Apache License 2.0.
+Puede utilizar, modificar, distribuir y adaptar este proyecto según los términos de la licencia Apache 2.0.
