@@ -1,6 +1,6 @@
 # Multifamily Underwriting Excel Template & Free Apartment Acquisition Calculator (Value-Add Real Estate Pro Forma)
+<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/e24b954e-059e-421a-a9c1-3c9ab6c82a99" />
 
-<img width="1060" height="790" alt="image" src="https://github.com/user-attachments/assets/4e7e3ff9-ad58-497b-b373-1e02dc6b40d2" />
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
 ![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Tool%20%2B%20Excel%20Workbook-green.svg)
@@ -21,8 +21,8 @@ This plug-and-play **Multifamily Underwriting Excel Template** and **Free Online
 > Ready to make a real offer, budget a renovation, or pitch a lender/partner? Get the complete, unlocked workbook that connects unit-by-unit rent rolls, construction pacing, and strict lender limits:  
 > 👉 [**Get the Full Multifamily Underwriting Excel Model (One-Time Small Investment, 30-Day Money-Back Guarantee)**](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add)
 >
-> 👀 **Want to Inspect the Tabs First?**  
-> 👉 [**Preview the Spreadsheet Layout on Google Sheets**](https://docs.google.com/spreadsheets/d/1lFjqX9GyKnwEHStzKeR1rcSUyhuLuChk/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true) *(Note: Preview-only `#NAME?` warnings may appear in Google Sheets due to Excel formula syntax differences; the downloaded `.xlsx` file runs cleanly in Microsoft Excel.)*
+<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/d686ed0a-8431-4124-bd4f-a74d34fbac57" />
+<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/a112fd40-5bfc-4394-bd51-850138d2a5e5" />
 
 ---
 
