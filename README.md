@@ -1,151 +1,182 @@
-# Multifamily Underwriting Excel Template & Apartment Acquisition Calculator (Value-Add Real Estate Pro Forma)
-<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/e24b954e-059e-421a-a9c1-3c9ab6c82a99" />
+# Multifamily Underwriting Excel Template & Value-Add Apartment Acquisition Model (Real Estate Pro Forma)
 
+<img width="1920" height="890" alt="Multifamily Underwriting Excel Dashboard Overview" src="https://github.com/user-attachments/assets/e24b954e-059e-421a-a9c1-3c9ab6c82a99" />
 
-![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Tool%20%2B%20Excel%20Workbook-green.svg)
-![Built For](https://img.shields.io/badge/Built%20For-Contractors%2C%20Solo%20Operators%20%26%20SMEs-orange.svg)
-![Automation](https://img.shields.io/badge/Setup-Ready%20Out%20of%20the%20Box%20%7C%20No%20Macros%20%7C%20Actively%20Maintained-brightgreen.svg)
+![License](https://img.shields.io/badge/Repo%20License-Apache%202.0-blue.svg)
+![Format](https://img.shields.io/badge/Format-Browser%20Demo%20%2B%20Excel%20Workbook%20(.xlsx)-green.svg)
+![Built For](https://img.shields.io/badge/Built%20For-Contractors%2C%20Solo%20Operators%20%26%20SME%20Sponsors-orange.svg)
+![Workbook](https://img.shields.io/badge/Workbook-Unlocked%20Formulas%20%7C%20No%20VBA%20Macros-brightgreen.svg)
 
-**Turn complex commercial apartment math into a clear, bank-ready Go/No-Go decision in 15 minutes—no finance background, fragile DIY spreadsheets, or $200/month software required.**
+A structured **Multifamily Underwriting Excel Template** and value-add apartment acquisition pro forma built for contractors, solo operators, small investment teams, and commercial real estate (CRE) advisors evaluating 5+ unit properties.
 
-Whether you are a contractor stepping up into multifamily rehabs, a solo operator buying your first 5+ unit building, or a small investment team evaluating deals on a tight deadline, **you don't need a Wall Street analyst team to look and operate like one.**
+Enter your property assumptions, unit-level rent roll, renovation budget, and lender terms into clearly marked input sheets to automatically cross-calculate **Net Operating Income (NOI), Entry & Exit Cap Rates, Phased Renovation Cash Flow, 4-Way Senior Debt Limits (LTV / LTC / DSCR / Debt Yield), Cash-on-Cash Return, Levered & Unlevered IRR, and Equity Multiple (MoIC)**—using unlocked, formula-driven Excel worksheets with zero VBA macros.
 
-This plug-and-play **Multifamily Underwriting Excel Template** and **Free Online Deal Screening Calculator** translates institutional commercial real estate (CRE) underwriting into a straightforward, copy-paste spreadsheet. Enter your property numbers once, and the workbook automatically cross-calculates **Net Operating Income (NOI), Cap Rates, Phased Renovation Cash Flow, 4-Way Lender Loan Limits (LTV/LTC/DSCR/Debt Yield), Cash-on-Cash Return, Levered IRR, and Equity Multiple (MoIC)**—with zero formula writing and zero VBA macros.
-
-> 🌐 **Step 1: Free 60-Second Deal Sanity Check (Browser)**  
-> Have a broker flyer on your desk right now? Run a fast preliminary filter with zero login or install:  
-> 👉 [**Launch the Free Interactive Multifamily Deal Screening Calculator**](https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/)
+> **Try the workflow:** [Open the interactive Browser Demo](https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/) — Explore a representative deal-screening workflow in your browser to see how income, debt constraints, and returns interact. This browser demo is a simplified product walkthrough; it does not include the full unit-by-unit rent roll, monthly cash flow engine, or complete analysis capabilities of the Excel workbook.
 >
-> 📥 **Step 2: Full Multi-Factor Excel Decision Engine (.XLSX)**  
-> Ready to make a real offer, budget a renovation, or pitch a lender/partner? Get the complete, unlocked workbook that connects unit-by-unit rent rolls, construction pacing, and strict lender limits:  
-> 👉 [**Get the Full Multifamily Underwriting Excel Model (One-Time Small Investment, 30-Day Money-Back Guarantee)**](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add)
->
-<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/d686ed0a-8431-4124-bd4f-a74d34fbac57" />
-<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/a112fd40-5bfc-4394-bd51-850138d2a5e5" />
+> **Use the full Excel workbook:** [Get the Full Multifamily Underwriting Excel Model (.xlsx)](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add) — Download the complete, unlocked 9-sheet Excel workbook for full acquisition underwriting, phased renovation budgeting, and lender/partner presentations.
 
 ---
 
-## 🧠 Why Understanding the Basics Isn't Enough: The Multi-Factor Execution Trap
+## Browser Demo vs. Full Excel Model at a Glance
 
-If you work in construction, single-family flipping, or small business operations, **you already understand the core logic**: buy underperforming units, renovate them on budget, raise rents to market, and refinance or sell for a profit.
+The interactive Browser Demo (hosted on GitHub Pages) lets you experience a representative portion of the multifamily screening process directly in your browser. The **Full Excel Model (`.xlsx`)** is the complete offline underwriting workbench that connects unit-level lease rollovers, monthly renovation pacing, four-constraint debt sizing, and exit sensitivity into an auditable decision file.
 
-**The problem isn't understanding the concept—it's executing all the moving parts at the exact same time.**
+| Capability / Component | Browser Demo (GitHub Pages) | Full Excel Model (`.xlsx`) |
+| :--- | :---: | :---: |
+| **Best For** | Exploring a representative screening workflow and testing initial flyer numbers | Full acquisition underwriting, renovation cash budgeting, and lender/partner pitches |
+| **Access & Environment** | Interactive web preview (no install required) | Local desktop Excel workbook (`.xlsx`), 100% unlocked formulas, no VBA macros |
+| **Privacy & Offline Use** | Runs in browser; use synthetic/sample figures only (see Data Handling Notice) | Runs locally on your device; keep proprietary rent rolls and deal files offline |
+| **Save & Reuse Across Deals** | Single-session preview only | Save unlimited local deal copies and custom templates |
+| **NOI, Cap Rate & Return Summary** | Representative high-level calculation | Complete automated calculation across 9 structured sheets |
+| **Unit-by-Unit Rent Roll & Lease Rollover** | — | Included (`Sheet 2` Rent Roll Input linked to monthly revenue timing) |
+| **Monthly Renovation & Downtime Cash Engine** | Simplified estimate | Included (`Sheet 4` & `Sheet 6` 60+ month phased CapEx & vacancy schedule) |
+| **4-Constraint Senior Debt Sizer (LTV / LTC / DSCR / DY)** | Summary view | Included (`Sheet 5` full simultaneous constraint test & binding limit detection) |
+| **Exit Valuation & Cap Rate Stress Testing** | Simplified preview | Included (`Sheet 7` Forward 12M NOI valuation & exit sensitivity) |
+| **Built-In Audit & Covenant Validation Checks** | — | Included (hard stops, covenant alerts, and NPV reconciliation checks) |
+| **Formula Transparency & Customization** | Fixed web logic | 100% unlocked, editable formulas with 3-layer architecture |
 
-Unlike single-family houses (priced by nearby "comps"), commercial multifamily properties (5+ units) are valued strictly on income and lender math:
+**Access & Commercial Terms:** The Browser Demo is freely accessible online for workflow evaluation. The Full Excel Model (`.xlsx`) is available as a one-time purchase with a 30-day money-back guarantee on the [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add).
 
-```text
-Property Value = Stabilized Net Operating Income (NOI) / Market Cap Rate
-```
+<img width="1920" height="890" alt="Multifamily Underwriting Cash Flow and Debt Sizing View" src="https://github.com/user-attachments/assets/d686ed0a-8431-4124-bd4f-a74d34fbac57" />
+<img width="1920" height="890" alt="Multifamily Value-Add Renovation Schedule and Return Metrics" src="https://github.com/user-attachments/assets/a112fd40-5bfc-4394-bd51-850138d2a5e5" />
 
-Because one single acquisition decision depends on **10+ interconnected variables colliding month by month**, even smart operators who build their own spreadsheets routinely overlook critical cross-impacts—and broker Offering Memorandums (OMs) are designed to hide them.
+---
 
-Whether you are pricing a **10-unit contractor-led rehab** or a **96-unit value-add acquisition**, here are the **4 cross-variable blind spots** that trip up DIY spreadsheets—and how this workbook automatically handles them for you:
+## What It Helps You Track
 
-### 1. The "Day-1 Rent Bump" Illusion (Lease Rollover × Revenue Timing)
-- **The Execution Trap:** You know market rent is $250/month higher than in-place rent, so a simple spreadsheet multiplies `$250 × Total Units` right away. In reality, existing leases legally lock in old rents until expiration, and your crew can only turn a few units per month.
-- **How This Workbook Protects You:** It automatically phases rent increases based on **actual lease expiration dates + your monthly renovation capacity**, showing your true Year-1 cash flow instead of an inflated broker fantasy.
+This workbook maps everyday multifamily acquisition questions to structured inputs, automated cross-sheet calculations, and clear decision outputs.
 
-### 2. The "Renovation Cash Bleed" Blind Spot (Crew Pacing × Downtime Vacancy × Debt Service)
-- **The Execution Trap:** As a contractor or hands-on buyer, you know your exact material and labor cost per unit ($12,000/door). What catches operators off guard is **downtime cash bleed**—paying full mortgage, taxes, and insurance while units sit empty during construction.
-- **How This Workbook Protects You:** A month-by-month renovation engine links unit turnaround pace, downtime vacancy, and CapEx draws directly to your cash flow statement, pinpointing the **exact cash reserve** you need so you never run short mid-rehab.
+| Deal Question / Problem | What the Workbook Handles | Result or Decision Supported |
+| :--- | :--- | :--- |
+| **"Am I overpaying for this building?"** | Connects asking price, closing costs, in-place NOI, and stabilized NOI to Entry Cap Rate and Yield-on-Cost | Reverse-engineer your maximum offer price (strike price) to hit target IRR or Cash-on-Cash returns |
+| **"Are the broker's rent projections realistic?"** | Compares unit-level in-place rents against market rents and actual lease expiration dates (`Rent Roll` tab) | Realistic Loss-to-Lease burn-off and phased revenue ramp instead of inflated Day-1 rent jumps |
+| **"Will I run out of cash halfway through the rehab?"** | Links per-unit rehab budgets, monthly crew turnaround capacity, downtime vacancy, and debt service (`Renovation` & `Cash Flow` tabs) | Exact monthly cash shortfall visibility and peak cash reserve required before closing |
+| **"How much will a commercial lender actually lend?"** | Simultaneously evaluates LTV, Loan-to-Cost (LTC), minimum DSCR, and Debt Yield (`Debt Sizing Engine`) | Bankable loan ceiling and true equity check required at closing—before signing an LOI |
+| **"Does a $15k–$20k/unit renovation actually pay back?"** | Models total CapEx drawdowns, unit downtime loss, and post-rehab rent premiums over the hold period | True value-add ROI, Yield-on-Cost spread, and renovation sensitivity thresholds |
+| **"What happens if interest rates or exit Cap Rates move?"** | Tests financing terms, forward 12-month NOI exit valuation, and disposition Cap Rate shifts (`Exit Valuation` tab) | Downside margin of safety across exit Cap Rates, timelines, and lending terms |
+| **"How do I present a credible pro forma to lenders or partners?"** | Consolidates outputs into an executive summary (`Equity Returns` & `Dashboard` tabs) | Clean, auditable IRR, Equity Multiple (MoIC), Cash-on-Cash, and NOI summaries ready for PDF export |
 
-### 3. The "Bank Says No" Financing Shock (LTV × LTC × DSCR × Debt Yield)
-- **The Execution Trap:** Many buyers assume *"25% down = 75% commercial loan."* In practice, commercial lenders test four constraints simultaneously—**LTV, Loan-to-Cost (LTC), Debt Service Coverage Ratio (DSCR), and Debt Yield**—and cap your loan at whichever limit is **lowest**. If current income only supports a 62% loan, you suddenly need 13% more cash at closing.
-- **How This Workbook Protects You:** Enter the property income and loan terms once, and the built-in Debt Sizing Engine tests all four lender rules side-by-side—showing your true bankable loan ceiling before you sign a Letter of Intent (LOI).
+---
 
-### 4. The "Wrong Exit Value" Miscalculation (Forward NOI × Exit Cap Rate Risk)
-- **The Execution Trap:** Valuing your exit or refinance off outdated Trailing 12-Month (T12) income distorts your value-add upside, while assuming market Cap Rates never rise leaves you exposed if rates shift.
-- **How This Workbook Protects You:** The exit module values your stabilized building using **Forward 12-Month NOI** (the exact standard used by institutional appraisers and buyers) and includes automatic Cap Rate sensitivity checks so you know your safety margin upfront.
+## Quick Start Workflow
 
-### Real-World Proof: Inflated Broker Flyer vs. This Stress-Tested Model
+The Excel workbook separates inputs, calculations, and outputs so you never need to write `XIRR`, `PMT`, or `INDEX/MATCH` formulas—or drag formulas across monthly columns.
 
-Here is what happens when you run the exact same apartment deal through multi-factor industry logic before putting earnest money at risk:
+1. **Set Deal & Financing Parameters (`Control Panel`):** Enter acquisition price, closing costs, hold period, exit Cap Rate, and lender constraints (maximum LTV, LTC, minimum DSCR, Debt Yield, interest rate, and amortization).
+2. **Input Rent Roll & Operating Baseline (`Rent Roll` & `Operations`):** Paste unit-level current rents, market rents, and lease expiration months, alongside vacancy, bad debt, operating expenses, and inflation assumptions.
+3. **Configure Renovation Pacing & Stress-Test Assumptions (`Renovation` & `Debt Engine`):** Enter per-unit CapEx budgets and realistic monthly unit-turn capacity, then adjust interest rates, DSCR limits, or exit Cap Rates to inspect downside cases.
+4. **Review Decision Outputs (`Equity Returns` & `Dashboard`):** Evaluate **Levered IRR, Unlevered IRR, Equity Multiple (MoIC), Average Cash-on-Cash Return, Stabilized Yield-on-Cost, Binding Loan Constraint, and Peak Cash Required** to make a documented Go/No-Go decision or export a summary for lenders and partners.
 
-| Underwriting Metric | Standard Broker Flyer (Best-Case Fiction) | This Automated Excel Model (Real-World Math) |
+> **Browser Demo vs. Workbook Scope:** You can use the [Browser Demo](https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/) to try a simplified version of Steps 1 and 4 (entering headline asking price, income, and rough financing terms to observe how NOI, debt sizing, and headline returns move). Steps 2 and 3—including unit-by-unit lease rollovers, monthly renovation pacing, downtime cash bleed, full 60+ month cash flows, and audit checks—require the Full Excel Model (`.xlsx`).
+
+---
+
+## The Business Logic & Methodology
+
+### The Industry Logic Behind Multifamily Value-Add Underwriting (and 4 Costly Blind Spots)
+
+> Unlike single-family homes priced by nearby sales comps, commercial multifamily properties (5+ units) are valued on income and lender math:
+>
+> $$\text{Property Value} = \frac{\text{Stabilized Net Operating Income (NOI)}}{\text{Market Cap Rate}}$$
+
+While the core value-add strategy—buy underperforming units, renovate on budget, raise rents to market, and refinance or sell—is straightforward, commercial underwriting breaks down when timing and lender rules collide. Here are four recurring blind spots that distort broker Offering Memorandums (OMs) and simplified spreadsheets:
+
+#### 1. The "Day-1 Rent Bump" Illusion (Lease Rollover & Revenue Timing)
+- **What happens in practice:** A broker flyer shows in-place rent is $250/month below market across 40 units and assumes full market rent in Year 1.
+- **Why the common approach fails:** Existing leases legally lock in prior rents until expiration, and renovation crews can only turn a bounded number of units per month.
+- **The consequence:** Overstated Year-1 Effective Gross Income (EGI), inflated early cash flow, and overstated Debt Service Coverage.
+- **How this workbook addresses it:** `Sheet 2` (Rent Roll) and `Sheet 4` (Renovation Schedule) phase Loss-to-Lease burn-off and post-rehab rent premiums strictly by actual lease expiration months and monthly unit-turn capacity.
+
+#### 2. The "Renovation Cash Bleed" Blind Spot (Crew Pacing, Downtime Vacancy & Debt Service)
+- **What happens in practice:** Contractors and hands-on buyers accurately estimate hard construction costs per unit (e.g., $12,000/door), but model renovation costs as a single lump sum separate from operating cash flow.
+- **Why the common approach fails:** While units sit vacant during construction and lease-up, the property still pays full debt service, property taxes, and insurance.
+- **The consequence:** Unexpected operating cash shortfalls mid-rehab that force emergency capital calls or stalled construction schedules.
+- **How this workbook addresses it:** `Sheet 6` (Monthly Cash Flow Engine) links monthly unit turnaround pace, renovation downtime vacancy, CapEx draws, and debt service on one unified timeline to identify peak cash required.
+
+#### 3. The "Bank Says No" Financing Shock (4-Way Lender Constraint Collision)
+- **What happens in practice:** A buyer assumes a standard 75% LTV commercial loan (25% down payment) when submitting an LOI.
+- **Why the common approach fails:** Commercial lenders simultaneously test four rules—**LTV, Loan-to-Cost (LTC), Minimum DSCR, and Debt Yield**—and cap loan proceeds at whichever constraint produces the **lowest** dollar amount.
+- **The consequence:** If in-place NOI only supports a 62% loan under DSCR or Debt Yield rules, the buyer suddenly faces a 13% equity funding gap prior to closing.
+- **How this workbook addresses it:** `Sheet 5` (Debt Sizing Engine) calculates all four loan ceilings side-by-side and automatically binds proceeds to `MIN(LTV, LTC, DSCR, Debt Yield)`.
+
+#### 4. The "Wrong Exit Value" Miscalculation (Trailing NOI & Static Exit Cap Rate)
+- **What happens in practice:** An underwriting sheet values the sale or refinance off Trailing 12-Month (T12) income during stabilization or assumes exit Cap Rates stay flat relative to entry Cap Rates.
+- **Why the common approach fails:** Institutional buyers and appraisers value stabilized multifamily assets on **Forward 12-Month NOI**, and even a 25–50 bps expansion in exit Cap Rates materially compresses levered equity returns.
+- **The consequence:** Mispriced exit proceeds and false confidence in projected IRR.
+- **How this workbook addresses it:** `Sheet 7` (Exit Valuation) prices disposition off Forward 12-Month NOI net of selling costs and remaining loan balance, paired with exit Cap Rate warning checks.
+
+#### Illustrative Example: Standard Broker Flyer vs. Stress-Tested Model
+
+*The following side-by-side comparison is an illustrative example showing how the same $18.0M acquisition changes when timing, downtime, and lender constraints are modeled together:*
+
+| Underwriting Metric | Illustrative Broker Flyer (Best-Case) | Stress-Tested Excel Model (Multi-Factor) |
 | :--- | ---: | ---: |
 | **Asking / Acquisition Price** | $18,000,000 | $18,000,000 |
-| **Projected Levered IRR** | 19.2% *(Inflated)* | **12.8% *(Bankable & Stress-Tested)*** |
+| **Projected Levered IRR** | 19.2% *(Unadjusted)* | **12.8% *(Constraint-Tested)*** |
 | **Rent Increases (GPR Upside)** | 100% Market Rent on Day 1 | **Phased by Lease Expirations & Turnovers** |
 | **Vacancy & Downtime** | Flat 5% Physical Vacancy | **Physical Vacancy + Rehab Downtime + Loss-to-Lease** |
 | **Commercial Loan Proceeds** | Unchecked 75% LTV Assumption | **Auto-Capped by LTV, LTC, Min. DSCR & Debt Yield** |
 | **Renovation Execution** | Instant Upgrade Assumed | **24-Month Phased CapEx Drawdown Schedule** |
-| **Exit / Refinance Valuation** | Unadjusted Trailing T12 | **Forward 12M Stabilized NOI + Exit Cap Stress Test** |
-
-The building didn't change—only the precision of your numbers changed. For a fraction of the cost of a single hour with a consultant, **you walk into every seller negotiation, bank meeting, and partner pitch with institutional-grade confidence.**
+| **Exit / Refinance Valuation** | Unadjusted Trailing T12 | **Forward 12M Stabilized NOI + Exit Cap Check** |
 
 ---
 
-## 📊 Everyday Deal Hurdles vs. Plug-and-Play Solutions
+### Why Understanding Value-Add Math Is Easy — But Applying It Yourself Breaks Down
 
-| What Keeps You Second-Guessing | How This Workbook Gives You Immediate Clarity |
-| :--- | :--- |
-| **"Am I overpaying for this building?"** | **Entry Cap Rate & Yield-on-Cost Tracker** lets you work backward from your target profit to find your exact maximum offer price. |
-| **"Are the seller's rent projections realistic?"** | **Rent Roll & Loss-to-Lease Analyzer** compares actual in-place leases against market rents per unit so revenue ramps realistically. |
-| **"Will I run out of cash halfway through the rehab?"** | **Monthly CapEx Pacing & Cash Shortfall Tracker** forecasts peak cash needed during heavy unit turns. |
-| **"How much will the bank actually lend me?"** | **4-Constraint Senior Debt Sizer** simultaneously checks LTV, LTC, DSCR, and Debt Yield to prevent closing-table surprises. |
-| **"Is a $15k/unit renovation actually worth it?"** | **Value-Add ROI & Payback Dashboard** tests whether your rehab budget produces enough rent lift to justify the work. |
-| **"How do I present this professionally to lenders or partners?"** | **Executive Summary Dashboard** generates clean, auditable IRR, Cash-on-Cash, Equity Multiple, and NOI charts ready for PDF export. |
+Understanding NOI, Cap Rates, and rehab budgets individually is manageable. What breaks DIY spreadsheets is keeping multiple interdependent variables synchronized across a 60-month timeline without circular references or broken links.
 
----
-
-## ⚖️ Free Browser Calculator vs. Full Excel Workbook: Which One Should You Use?
-
-Both tools are built to work together as a practical workflow: use the free browser calculator to filter out obvious bad deals in 60 seconds, and switch to the Excel workbook when you need to cross-check all deal variables, budget a real renovation, or present numbers to a bank or partner.
-
-| Capability | Free Browser Screening Tool | Full Automated Excel Model (.XLSX) |
-| :--- | :---: | :---: |
-| **Best Used For** | 60-second initial filter on a broker flyer | Real acquisition decisions, rehab budgeting & lender/partner pitches |
-| **Instant Use / Zero Setup** | Yes (runs in browser) | Yes (100% plug-and-play desktop Excel file) |
-| **Quick NOI, Loan & Return Check** | Included | Included |
-| **Unit-by-Unit Rent Roll & Lease Rollover** | — | **Full Automated Schedule** |
-| **Month-by-Month Renovation & Cash Bleed Engine** | Basic estimate | **Complete 60+ Month Cash Flow Forecast** |
-| **Full 4-Constraint Debt Sizer (LTV/LTC/DSCR/DY)** | Summary only | **Complete Lender Stress-Test Engine** |
-| **Save Unlimited Deals & Offline Ownership** | — | **Unlimited Local Copies (No Monthly SaaS Fee)** |
-| **Unlocked, Auditable Formulas (No VBA/Macros)** | — | **100% Transparent & Customizable** |
-| **Continuous Bug Fixes & Product Updates** | Included | **Included + 30-Day Money-Back Guarantee** |
-
-Why pay **$150–$300 every month** for bloated enterprise software when you only underwrite a handful of deals a month? Own a fast, lightweight, professionally maintained Excel decision engine for a **one-time, SME-friendly price**—and use it on unlimited deals for years.
-
-👉 [**Get the Full Unlocked Excel Model — Instant Download**](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add)
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Lease Expirations & Crew Capacity** | Hardcoded annual rent growth ignores when leases expire or how many units a crew can physically renovate each month | Automated monthly schedule caps renovated units by lease rollover and crew throughput |
+| **Rehab Downtime & Operating Coverage** | Physical vacancy is entered as a flat 5%, masking temporary occupancy drops during heavy turns and hiding monthly DSCR dips | Models physical vacancy, bad debt, Loss-to-Lease, and renovation downtime separately with monthly DSCR covenant alerts |
+| **Simultaneous Debt Constraints** | Manually toggling between LTV and DSCR formulas misses Debt Yield or LTC limits when rates or rehab budgets change | Dedicated `Debt Sizing Engine` evaluates LTV, LTC, DSCR, and Debt Yield simultaneously and locks in the binding limit |
+| **CapEx Draws & Cash Reserves** | Total rehab cost is dumped into Month 0, distorting IRR timing and failing to show interim working-capital peaks | Monthly CapEx drawdown schedule ties renovation pace directly to monthly cash flow and peak equity checks |
+| **Forward Exit NOI & Loan Payoff** | Exit value is calculated off the final year's trailing cash flow or ignores remaining amortization balance and selling fees | `Exit Valuation` projects Forward 12-Month NOI, deducts selling costs and exact amortized loan balance, and reconciles NPV |
+| **Formula Integrity Across Edits** | Mixing inputs and formulas on one tab causes silent reference errors when adjusting hold periods or unit counts | Strict 3-layer separation (`Input -> Calculation -> Output`) plus built-in validation rules and audit flags |
 
 ---
 
-## 👥 Who This Is Built For
+### Everyday Broker Flyers & DIY Spreadsheets vs. This Workbook
 
-- **Contractors & Rehabbers Stepping Into Value-Add Multifamily:** You already know construction budgets, material costs, and crew timelines. Plug your real rehab numbers into this financial engine to verify deal profit, protect your working capital, and pitch capital partners with authority.
-- **First-Time Commercial Buyers & Small-to-Mid-Sized Operators (SMEs):** Transition smoothly from residential comps to commercial NOI valuation without getting overwhelmed by financial modeling or risking a costly blind spot on your first 5–100 unit deal.
-- **Solo Deal Sponsors, GPs & Small Investment Teams:** Screen dozens of broker Offering Memorandums down to the few deals that actually pencil, then export clean, credible return summaries that earn instant trust from lenders and investors.
-- **Commercial Real Estate (CRE) Brokers & Advisors:** Stress-test seller asking prices, validate value-add upside, and share transparent pro formas that hold up under bank scrutiny.
+Manual spreadsheets can work for quick back-of-the-envelope checks, but recurring commercial acquisitions require consistent logic, clear audit trails, and fast scenario testing.
 
-*(Note: This is a pre-acquisition financial underwriting and decision-support workbook. It contains zero macros/VBA and does not replace post-closing property management software like AppFolio, Buildium, or Yardi.)*
-
----
-
-## 🎯 4 Real-World Scenarios Where This Template Pays for Itself on Day 1
-
-1. **5-Minute Broker Flyer Reality Check:** A broker sends a 40-page PDF promising a "20% IRR value-add play." Paste the unit count, current income, and asking price into the inputs to see within minutes whether the deal actually works at today's interest rates.
-2. **Contractor & Value-Add Renovation Budgeting:** Evaluating a 1970s–1990s B-Class or C-Class apartment building? Plug in your per-unit rehab cost (e.g., $12,000/unit), monthly crew capacity (e.g., 4 units/month), and expected rent bump ($250/month) to verify true renovation ROI and peak cash needed.
-3. **Interest Rate & Lender Stress-Testing:** Test how a +0.50% interest rate jump or stricter 1.25x DSCR requirement changes your maximum loan proceeds and required down payment before signing an LOI.
-4. **Reverse-Engineering Your Maximum Offer Price (Strike Price):** Stop guessing what to offer. Adjust the acquisition price cell until the dashboard hits your exact target return (e.g., 8% Cash-on-Cash or 15% IRR)—giving you a rock-solid, data-backed offer price to present to the seller.
+| Real-World Challenge | Common Broker Flyer / DIY Approach | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Initial Deal Screening vs. Deep Underwriting** | Rebuilding a one-off spreadsheet for every broker OM, or trusting broker summary tables as-is | Screen headline feasibility in the Browser Demo, then move promising deals into the standardized 9-sheet Excel model |
+| **Testing Rate & Cap Rate Sensitivity** | Manually editing scattered cells and risking broken links across cash flow and debt tabs | Centralized `Control Panel` updates debt sizing, monthly cash flows, exit value, and return metrics automatically |
+| **Budgeting Renovation Working Capital** | Tracking contractor bids in one file and mortgage payments in another, missing peak cash shortfalls | Integrates per-unit CapEx, monthly turn pace, downtime vacancy, and debt service into one monthly cash flow forecast |
+| **Reviewing & Auditing Assumptions** | Hard for partners, lenders, or co-sponsors to verify where numbers come from or spot invalid inputs | Color-coded inputs, unlocked formulas, explicit audit checks (hard stops & warnings), and a clean executive `Dashboard` |
 
 ---
 
-## 🚀 Quick Start: From Raw Numbers to Bank-Ready Clarity in 4 Steps
+## Who It Is Built For & Supported Scenarios
 
-You do not need to write `XIRR`, `PMT`, or `INDEX/MATCH` formulas—**you don't even need to drag formulas across columns.** Every calculation layer is pre-wired behind clearly marked input cells.
+### Target Users
 
-1. **Run a 60-Second Sanity Check (Free):** Open the [Free Interactive Multifamily Web Calculator](https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/) and enter the asking price, current NOI, and rough loan terms to see if the deal deserves deeper analysis.
-2. **Paste Your Property & Rehab Data into Excel:** Open the [Full Automated Excel Model](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add), paste your rent roll baseline, operating expenses, per-unit renovation budget, and monthly rehab pace into the color-coded input tabs.
-3. **Stress-Test Debt & Exit Assumptions:** Adjust interest rates, DSCR/Debt Yield limits, and exit Cap Rates to test downside risk in seconds.
-4. **Review & Export Your Decision Dashboard:** Instantly inspect **Levered IRR, Unlevered IRR, Equity Multiple (MoIC), Average Cash-on-Cash Return, Stabilized Yield-on-Cost, and Peak Cash Required**—ready to walk away from bad deals or present winners to lenders and partners.
+- **Contractors & Rehabbers Expanding into Multifamily:** Pair real-world construction costs and crew pacing with structured commercial financing and NOI math to protect working capital and present credible numbers to capital partners.
+- **First-Time Commercial Buyers & SME Operators:** Transition from residential comps to 5–100+ unit income valuation using institutional underwriting structure without enterprise software overhead.
+- **Solo Deal Sponsors, GPs & Small Investment Teams:** Filter broker Offering Memorandums consistently, validate downside risk, and export transparent pro formas for lenders and equity partners.
+- **CRE Brokers & Advisors:** Stress-test seller pricing expectations and build transparent value-add pro formas that stand up to bank underwriting review.
+
+### Supported Acquisition Scenarios
+
+1. **Broker Flyer Stress-Testing:** Validate whether a marketed "value-add upside" deal still works under current interest rates, realistic lease rollovers, and actual lender Debt Yield limits.
+2. **Value-Add Renovation Budgeting (B-Class / C-Class):** Model per-unit rehab budgets (e.g., $12,000–$20,000/door), crew turnaround limits (e.g., 4 units/month), and expected rent bumps to verify renovation payback and cash reserves.
+3. **Interest Rate & Lender Stress-Testing:** Measure how a +50 bps rate increase or stricter 1.25x DSCR requirement reduces maximum loan proceeds and increases required closing equity before signing an LOI.
+4. **Reverse-Engineering Maximum Offer Price (Strike Price):** Adjust the purchase price input until the dashboard meets your target return threshold (e.g., 8% Cash-on-Cash or 15% Levered IRR) to establish a data-backed bid.
+
+### Scope & Limitations
+
+- This workbook is designed for **pre-acquisition financial underwriting, renovation cash planning, and investment decision support** for stabilized or value-add multifamily properties.
+- It uses **standard Excel formulas only (no VBA/macros)** and does **not** replace post-closing property management, tenant ledger, or accounting software (such as AppFolio, Buildium, or Yardi).
+- Complex multi-tier GP/LP waterfall distributions, ground-up construction draws, or tax depreciation/K-1 modeling are outside the core scope unless customized by the user in the unlocked workbook.
 
 ---
 
-## 📐 Technical Details, Workbook Architecture & Worked Example
+## Technical Details
 
 <details>
-<summary><strong>Click to expand: 9-Sheet Architecture, Full 96-Unit Worked Example, Formula Logic & Audit Rules</strong></summary>
+<summary><strong>Click to expand: 9-Sheet Workbook Architecture, Browser Demo Scope, 96-Unit Worked Example, Formula Reference & Audit Rules</strong></summary>
 
 ---
 
@@ -175,26 +206,30 @@ OUTPUT LAYER (Decision & Presentation Ready)
 
 | Sheet | Function |
 | :--- | :--- |
-| **Control Panel** | Acquisition price, closing costs, hold period, and financing parameters |
-| **Rent Roll** | Unit-level lease expiration baseline and current vs. market rents |
-| **Operations** | Vacancy, bad debt, operating expenses, and inflation assumptions |
-| **Renovation** | Monthly value-add unit turnaround schedule and CapEx drawdowns |
-| **Debt Engine** | Simultaneous LTV, LTC, DSCR, and Debt Yield constraint sizing |
-| **Cash Flow** | Monthly operating, capital, and debt service cash flow forecast |
-| **Exit** | Forward 12-month NOI disposition valuation and net sale proceeds |
-| **Equity Returns** | Levered/Unlevered IRR, Equity Multiple (MoIC), and Cash-on-Cash |
-| **Dashboard** | Executive visual summary for fast go/no-go decisions |
+| **Control Panel** | Acquisition price, closing costs, hold period, exit Cap Rate, and financing parameters |
+| **Rent Roll Input** | Unit-level lease expiration baseline and current vs. market rents |
+| **Operations Assumptions** | Vacancy, bad debt, operating expenses, and inflation assumptions |
+| **Renovation Schedule** | Monthly value-add unit turnaround schedule and CapEx drawdowns |
+| **Debt Sizing Engine** | Simultaneous LTV, LTC, DSCR, and Debt Yield constraint sizing |
+| **Monthly Cash Flow Engine** | Monthly operating, capital, and debt service cash flow forecast (60+ months) |
+| **Exit Valuation** | Forward 12-month NOI disposition valuation and net sale proceeds |
+| **Equity Returns** | Levered/Unlevered IRR, Equity Multiple (MoIC), and Cash-on-Cash returns |
+| **Dashboard** | Executive visual summary for fast Go/No-Go decisions and PDF export |
+
+#### Browser Demo Implementation Note
+
+The GitHub Pages Browser Demo (`https://hyvoid.github.io/Multifamily-Value-Add-Acquisition-Model/`) implements a lightweight, simplified browser calculation layer for demonstrating headline NOI, debt sizing concepts, and return sensitivity. It intentionally omits the unit-level `Rent Roll Input` table, full 60+ month `Monthly Cash Flow Engine`, detailed `Renovation Schedule` downtime pacing, audit validation layer, and local file saving found in the 9-sheet `.xlsx` workbook.
 
 ---
 
-### Full Worked Example: 96-Unit Value-Add Apartment Acquisition
+### Worked Example: 96-Unit Value-Add Apartment Acquisition *(Illustrative Scenario)*
 
 #### Acquisition & Operations Inputs
 
 | Input Parameter | Value |
 | :--- | ---: |
 | Purchase Price | $18,000,000 |
-| Closing Costs | 2.0% |
+| Closing Costs | 2.0% ($360,000) |
 | Renovation Budget ($20,000/unit) | $1,920,000 |
 | Hold Period / Exit Cap Rate | 5 Years / 5.75% |
 | Current Avg. Rent / Market Rent | $1,250 / $1,520 |
@@ -224,7 +259,7 @@ OUTPUT LAYER (Decision & Presentation Ready)
 | **Average Cash-on-Cash** | **9.4%** |
 | **Stabilized Yield-on-Cost** | **9.3%** |
 
-**Sensitivity Takeaway:** This deal remains attractive only if renovation completion stays under 30 months, exit Cap Rates remain below 6.00%, achieved rent premiums exceed $175/unit/month, and lender Debt Yield requirements stay below 9.0%.
+**Sensitivity Takeaway:** In this illustrative scenario, the acquisition remains attractive only if renovation completion stays under 30 months, exit Cap Rates remain below 6.00%, achieved rent premiums exceed $175/unit/month, and lender Debt Yield requirements stay below 9.0%.
 
 ---
 
@@ -299,76 +334,66 @@ MoIC        = Positive_Cashflows / Initial_Equity
 
 ---
 
-## 🏗️ About Theseus Workshop: Expert-Level Industry Logic, Made Plug-and-Play
+## Questions, Feedback & Ongoing Product Updates
 
-At **Theseus Workshop**, our mission is simple: **take institutional-grade industry expertise and turn it into practical, ready-to-use Excel tools that everyday operators, contractors, and small businesses can use right away.**
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest workflow improvements, report issues, or follow product updates through the links below.
 
-You shouldn't need a corporate finance team or expensive monthly SaaS subscriptions to make high-stakes commercial decisions with confidence. We build affordable, out-of-the-box decision workflows across **Construction, Real Estate, Cash Flow Management, Supply Chain, Lean Manufacturing, and Compliance**—helping hands-on operators accomplish big things with a small, one-time investment.
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model/issues) *(Please include the workbook version, affected sheet/workflow, expected vs. actual result, and reproducible steps.)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-Because this Multifamily Underwriting Model is one of our flagship products, it is **actively maintained**: we continuously fix edge-case bugs, refine usability based on real-world user feedback, and keep every formula clean and auditable to earn your long-term trust.
-
-### Related Construction & Real Estate Workflow Templates
-
-Pair this Multifamily Underwriting Model with our companion tools for job costing, land feasibility, bridge financing, and cash flow control:
-
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *Which contractor jobs and clients are actually profitable?* Connects estimates, job execution, and actual costs in one contractor profitability workflow.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *What is the maximum land price that still leaves a bankable margin?* Screens land comps, construction budgets, and profit-on-cost thresholds.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *What is a property truly worth across valuation methods?* Compares multiple valuation approaches with tax and CapEx modeling.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *Which bridge or residential transition loan structure works best?* Sizes and compares short-term rehab/bridge financing scenarios.
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *Will your residential build hit target margin after waste and trade rate shifts?* Separates physical quantities from volatile trade rates for accurate tender quotes.
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — *Why is cash always tight even on profitable projects?* Forecasts rolling liquidity under changing draw schedules and expenses.
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *Are shared expenses allocated fairly across properties or LLCs?* Distributes vendor invoices cleanly across multiple entities and assets.
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *What is each partner or investor actually owed?* Tracks multi-investor pool ownership using NAV-based accounting.
-
-👉 **Browse the Complete Store:** [**Explore All Ready-to-Use Commercial Decision Toolkits at TheseusWorkshop.com**](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20funnel&utm_content=multifamily-value-add)
-
-<details>
-<summary><strong>Explore More SME Business & Operations Toolkits (Supply Chain, Cash Flow, Lean Manufacturing & Compliance — 20+ Templates)</strong></summary>
-
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Forecast integrated income statement, balance sheet, and cash flow scenarios.
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Separate personal and business cash flows into independently tracked budgets.
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — Reconcile long-term fund transfers and accrued interest into a clear current balance.
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Allocate shared corporate costs across operating facilities while preserving source reconciliation.
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measure multi-currency trade profitability after FX effects.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls.
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconcile PO-estimated landed costs against actual freight, duty, FX, and retailer deductions.
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Calculate parametric label pricing across quantity-tier discount breaks.
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Allocate factory labor, utilities, overhead, and materials to every SKU.
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Connect recipe costing, sales, inventory, and operating expenses into a unified shop P&L.
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Measure booking-level freight profitability across mixed-currency transactions.
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Consolidate customs clearance and fleet execution into container-level profitability.
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconstruct true order-level profitability across multi-channel e-commerce payouts and fees.
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Connect Shopify sales, ad spend, bank transactions, and inventory into a 12-week cash forecast.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconcile multi-store Shopify exports against SKU COGS, OPEX, and bank statements.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Turn Amazon Seller Central SQP and Sellerboard exports into standardized weekly business reviews.
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Govern pricing adjustments through configurable guard rails.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Track weekly cash burn, MRR/ARR waterfall variance, and runway.
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Forecast multi-year cash burn, unit economics, and fundraising dilution.
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Calculate per-booking tour job costs, AR/AP settlement, and multi-currency cash flow.
-
-</details>
+_Privacy reminder: Share synthetic or adequately de-identified examples only. Do not upload actual rent rolls, tenant details, property addresses, lender correspondence, offering memoranda, investor records, raw workbooks, or confidential acquisition assumptions in public GitHub issues or discussions._
 
 ---
 
-## 🔄 Ongoing Updates, Questions & Feedback
+## About Theseus Workshop
 
-This workbook is one of our flagship products and is actively maintained. If you encounter an edge-case calculation issue, have a question about how to apply it to your deal, or want to request a workflow improvement, reach out anytime:
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-- **Questions & Usage Help:** [Open a Discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Workflow Ideas & Feature Requests:** [Share an Idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Bug Fixes & Product Updates:** [Follow Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Report a Bug:** Use the **Report a bug** issue form in this repository. Please include the workbook version, affected sheet/workflow, expected vs. actual result, and reproducible steps.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-*Do not submit actual rent rolls, tenant details, property addresses, lender correspondence, offering memoranda, investor records, or confidential acquisition assumptions. Always use fictional properties and synthetic inputs.*
+- **Get this tool:** [Multifamily Underwriting Excel Model — Product Page](https://www.theseusworkshop.com/l/hmkjuu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multifamily-value-add)
+- **Browse all toolkits:** [Theseus Workshop](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20funnel&utm_content=multifamily-value-add)
 
-## Privacy & Data Handling Notice
+### Companion Tools
 
-Please use synthetic or adequately de-identified examples when reporting an issue. Do not publish raw workbooks, customer / supplier / employee / tenant / property / investor / production / payroll / transaction records, confidential commercial data, credentials, or screenshots containing sensitive information in public GitHub issues or discussions.
+Explore adjacent construction, real estate financing, and capital-control templates that pair directly with multifamily acquisitions and rehabs:
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Connects renovation estimates, job execution, and actual costs to track contractor profitability by project.
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Screens land comps, construction budgets, and profit-on-cost thresholds to determine maximum land price.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Compares multiple property valuation approaches alongside tax and CapEx modeling.
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Sizes and compares short-term bridge and residential transition loan structures for heavy rehabs.
+- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Separates physical quantities from volatile trade rates to protect residential build margins.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts rolling operating liquidity across changing draw schedules and project expenses.
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Allocates shared vendor invoices and overhead cleanly across multiple properties or LLCs.
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Tracks multi-investor capital contributions and ownership balances using NAV-based accounting.
 
-## License
+---
 
-This project is licensed under the **Apache License 2.0**.
+## License & Data Handling Notice
 
-You are free to use, modify, distribute, and adapt this project under the terms of the Apache License 2.0.
+### License Scope
+
+- **GitHub Repository Source Code & Documentation:** Licensed under the **Apache License 2.0**. You may use, modify, and distribute the repository's public source code and documentation under the terms of the Apache License 2.0 (see the `LICENSE` file in this repository).
+- **Full Excel Workbook (`.xlsx`):** Distributed commercially via Theseus Workshop and governed by the product access and license terms provided at purchase.
+
+### Privacy & Data Handling Notice
+
+Please use synthetic or adequately de-identified examples when reporting an issue or posting in discussions. Do not publish raw workbooks, customer, supplier, employee, tenant, property, investor, payroll, or transaction records, confidential commercial data, credentials, or screenshots containing sensitive information in public GitHub issues or discussions.
+
+For browser-based demo tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your deal underwriting clearer, smoother, and more rewarding.
