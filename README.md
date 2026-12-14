@@ -340,7 +340,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model/issues) *(Please include the workbook version, affected sheet/workflow, expected vs. actual result, and reproducible steps.)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model/issues/new?template=bug-report.yml) *(Please include the workbook version, affected sheet/workflow, expected vs. actual result, and reproducible steps.)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Share synthetic or adequately de-identified examples only. Do not upload actual rent rolls, tenant details, property addresses, lender correspondence, offering memoranda, investor records, raw workbooks, or confidential acquisition assumptions in public GitHub issues or discussions._
