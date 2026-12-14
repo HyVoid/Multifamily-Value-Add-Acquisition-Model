@@ -364,7 +364,7 @@ Explore adjacent construction, real estate financing, and capital-control templa
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Screens land comps, construction budgets, and profit-on-cost thresholds to determine maximum land price.
 - **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Compares multiple property valuation approaches alongside tax and CapEx modeling.
 - **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Sizes and compares short-term bridge and residential transition loan structures for heavy rehabs.
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Separates physical quantities from volatile trade rates to protect residential build margins.
+- **[UK-residential-construction-estimating](https://github.com/HyVoid/UK-residential-construction-estimating)** — Separates physical quantities from volatile trade rates to protect residential build margins.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts rolling operating liquidity across changing draw schedules and project expenses.
 - **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Allocates shared vendor invoices and overhead cleanly across multiple properties or LLCs.
 - **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Tracks multi-investor capital contributions and ownership balances using NAV-based accounting.
