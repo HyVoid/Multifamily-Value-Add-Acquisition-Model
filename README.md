@@ -360,7 +360,7 @@ Theseus Workshop turns established business and operational logic into practical
 
 Explore adjacent construction, real estate financing, and capital-control templates that pair directly with multifamily acquisitions and rehabs:
 
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Connects renovation estimates, job execution, and actual costs to track contractor profitability by project.
+- **[construction-Contractor-Estimating](https://github.com/HyVoid/construction-Contractor-Estimating)** — Connects renovation estimates, job execution, and actual costs to track contractor profitability by project.
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Screens land comps, construction budgets, and profit-on-cost thresholds to determine maximum land price.
 - **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Compares multiple property valuation approaches alongside tax and CapEx modeling.
 - **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Sizes and compares short-term bridge and residential transition loan structures for heavy rehabs.
