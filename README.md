@@ -362,8 +362,8 @@ Explore adjacent construction, real estate financing, and capital-control templa
 
 - **[construction-Contractor-Estimating](https://github.com/HyVoid/construction-Contractor-Estimating)** — Connects renovation estimates, job execution, and actual costs to track contractor profitability by project.
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Screens land comps, construction budgets, and profit-on-cost thresholds to determine maximum land price.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Compares multiple property valuation approaches alongside tax and CapEx modeling.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Sizes and compares short-term bridge and residential transition loan structures for heavy rehabs.
+- **[Real-Estate-Valuation](https://github.com/HyVoid/Real-Estate-Valuation)** — Compares multiple property valuation approaches alongside tax and CapEx modeling.
+- **[loan-sizer-excel](https://github.com/HyVoid/loan-sizer-excel)** — Sizes and compares short-term bridge and residential transition loan structures for heavy rehabs.
 - **[UK-residential-construction-estimating](https://github.com/HyVoid/UK-residential-construction-estimating)** — Separates physical quantities from volatile trade rates to protect residential build margins.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts rolling operating liquidity across changing draw schedules and project expenses.
 - **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Allocates shared vendor invoices and overhead cleanly across multiple properties or LLCs.
